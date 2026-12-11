@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>optimized-sim · Results</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0}
+a{color:#9AA1AE;text-decoration:none}a:hover{color:#ECEEF2}
+button{font-family:inherit;cursor:pointer}
+input,textarea{font-family:inherit}
+.pt{width:100%;min-width:760px;border-collapse:separate;border-spacing:0;overflow:clip;font-size:13px}
+.pt th,.pt td{padding:10px 10px;border-bottom:1px solid #2C313B;text-align:left;vertical-align:middle}
+.pt thead th{color:#9AA1AE;font-weight:600;font-size:12px}
+.pt tbody th{font-weight:600}
+.pt tfoot th,.pt tfoot td{border-bottom:0;font-weight:800}
+.pt .cc{display:inline-flex;align-items:center;gap:10px}
+.pt .pf{flex:0 0 32px;width:32px;height:32px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:800}
+.pt .cn{display:inline-flex;flex-direction:column;line-height:1.3}
+.pt .cs{color:#9AA1AE;font-size:12px;font-weight:500}
+.pt .sh{display:inline-flex;align-items:center;gap:8px}
+.pt .tk{display:inline-block;width:72px;height:6px;border-radius:3px;background:#20242C;overflow:hidden}
+.pt .mu{color:#9AA1AE;font-weight:500;margin-left:6px}
+</style>
+</helmet>
+<div style="min-height: 1560px; background: #111317; color: #ECEEF2; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-variant-numeric: tabular-nums; display: flex; flex-wrap: wrap">
+<nav aria-label="Main navigation" style="flex: 0 0 84px; background: #0C0E11; border-right: 1px solid #22262E; padding: 16px 8px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="margin-bottom: 14px"><path d="M12 2l8 10-8 10-8-10z" fill="none" stroke="#3CCF9E" stroke-width="2"></path><path d="M12 7l4 5-4 5-4-5z" fill="#3CCF9E"></path></svg>
+<a href="EN-Teams.dc.html" style="width: 68px; height: 60px; border-radius: 12px; background: #17342B; color: #3CCF9E; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"></path><path d="M16 4.5a3.5 3.5 0 010 7M18 14.8c2 .8 3.2 2.6 3.5 5.2"></path></svg>Teams</a>
+<a href="EN-Characters.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4.2 4-6.5 8-6.5s7 2.3 8 6.5"></path></svg>Characters</a>
+<a href="EN-Artifacts.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M12 3c2 2.5 2 4.5 0 6-2-1.5-2-3.5 0-6zM21 12c-2.5 2-4.5 2-6 0 1.5-2 3.5-2 6 0zM12 21c-2-2.5-2-4.5 0-6 2 1.5 2 3.5 0 6zM3 12c2.5-2 4.5-2 6 0-1.5 2-3.5 2-6 0z"></path></svg>Artifacts</a>
+<a href="EN-Weapons.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 3.5L20.5 3.5 20.5 9.5 9 21 3 15z"></path><path d="M6 12l6 6"></path></svg>Weapons</a>
+<a href="EN-Workshop-Character.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 006 21h12a1.7 1.7 0 001.5-2.5L14 9V3"></path><path d="M7.5 15h9"></path></svg>Workshop</a>
+<a href="EN-Settings.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600; margin-top: auto"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Settings</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 20px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<header style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px">
+<div style="flex: 1 1 260px; min-width: 0">
+<div style="color: #9AA1AE; font-size: 13px; display: flex; align-items: center; gap: 6px; min-height: 28px"><a href="EN-Teams.dc.html">All teams</a><span aria-hidden="true">/</span><a href="EN-Team.dc.html">Raiden National</a></div>
+<h1 style="margin: 2px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em">Results</h1>
+</div>
+<div role="tablist" aria-label="Team sections" style="display: flex; padding: 3px; border-radius: 12px; background: #181B21">
+<a href="EN-Team.dc.html" role="tab" aria-selected="false" style="height: 38px; padding: 0 14px; border-radius: 10px; display: flex; align-items: center; font-weight: 600">Overview</a>
+<a href="EN-Script.dc.html" role="tab" aria-selected="false" style="height: 38px; padding: 0 14px; border-radius: 10px; display: flex; align-items: center; font-weight: 600">Script</a>
+<a href="EN-Optimize.dc.html" role="tab" aria-selected="false" style="height: 38px; padding: 0 14px; border-radius: 10px; display: flex; align-items: center; font-weight: 600">Optimize</a>
+<a href="#" role="tab" aria-selected="true" style="height: 38px; padding: 0 14px; border-radius: 10px; display: flex; align-items: center; font-weight: 600; background: #20242C; color: #ECEEF2">Results</a>
+</div>
+<button style="height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid #2C313B; background: transparent; color: #ECEEF2; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V6a2 2 0 012-2h8"></path></svg>Copy config</button>
+<button style="height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid #2C313B; background: transparent; color: #ECEEF2; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"></path><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"></path></svg>Share link</button>
+<button style="height: 44px; padding: 0 20px 0 16px; border-radius: 12px; border: 0; background: #3CCF9E; color: #0B1A14; font-size: 14px; font-weight: 800; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 12a8 8 0 11-2.3-5.6"></path><path d="M20 4v5h-5"></path></svg>Run again</button>
+</header>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; font-size: 13px">
+<span style="color: #9AA1AE">1000 iterations · seed 1734 · 21.0 s rotation · engine 2.47 · sample data</span>
+<span style="height: 28px; padding: 0 12px; border-radius: 14px; background: #3A2E14; color: #F2B84B; font-weight: 600; display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #F2B84B"></span>Bennett's artifact changed — result is out of date</span>
+</div>
+<section aria-label="Key figures" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px">
+<sc-for list="{{kpis}}" as="k" hint-placeholder-count="5">
+<div style="background: #181B21; border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px">
+<span style="color: #9AA1AE; font-size: 12px; font-weight: 600">{{k.label}}</span>
+<span style="height: 36px; display: flex; align-items: flex-end; font-size: {{k.fs}}; font-weight: 800; letter-spacing: -0.01em; line-height: 1; color: {{k.vc}}">{{k.value}}</span>
+<span style="color: #9AA1AE; font-size: 12px">{{k.sub}}</span>
+</div>
+</sc-for>
+</section>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: stretch">
+<section aria-labelledby="dist-title" style="flex: 1.6 1 560px; min-width: 0; background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px">
+<h2 id="dist-title" style="margin: 0; font-size: 16px; font-weight: 800">DPS distribution</h2>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; color: #9AA1AE; font-size: 12px">
+<span style="display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 3px; background: #3CCF9E"></span>Within ±1σ · 39,340–43,220</span>
+<span style="display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 3px; background: #2A7A60"></span>Outside ±1σ</span>
+<span style="display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 2px; height: 12px; background: #ECEEF2"></span>Mean</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; gap: 8px">
+<div aria-hidden="true" style="flex: 0 0 28px; position: relative; height: 230px; color: #9AA1AE; font-size: 11px">
+<span style="position: absolute; right: 0; top: 25px">90</span>
+<span style="position: absolute; right: 0; top: 124px">45</span>
+<span style="position: absolute; right: 0; bottom: -7px">0</span>
+</div>
+<div role="img" aria-label="DPS distribution over 1000 iterations in 24 bins from 36,410 to 46,050. Bell-shaped: the tallest bin holds 90 iterations just below 41,230. Mean 41,280, standard deviation 1,940." style="flex: 1; min-width: 0; position: relative; height: 230px; display: flex; align-items: flex-end; gap: 3px; border-bottom: 1px solid #2C313B">
+<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 32px; border-top: 1px dashed #2C313B"></span>
+<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 131px; border-top: 1px dashed #2C313B"></span>
+<sc-for list="{{hist}}" as="b" hint-placeholder-count="24"><span style="position: relative; flex: 1; height: {{b.h}}; background: {{b.c}}; border-radius: 3px 3px 0 0"></span></sc-for>
+<span aria-hidden="true" style="position: absolute; left: 50.52%; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: #ECEEF2"></span>
+<span aria-hidden="true" style="position: absolute; left: 50.52%; top: 4px; margin-left: 8px; font-size: 12px; font-weight: 800; white-space: nowrap">Mean 41,280</span>
+</div>
+</div>
+<div aria-hidden="true" style="margin-left: 36px; display: flex; justify-content: space-between; color: #9AA1AE; font-size: 11px"><span>36,410</span><span>38,820</span><span>41,230</span><span>43,640</span><span>46,050</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 20px; color: #9AA1AE; font-size: 13px">
+<span>Median <strong style="color: #ECEEF2; font-weight: 800">41,250</strong></span>
+<span>5th percentile <strong style="color: #ECEEF2; font-weight: 800">38,090</strong></span>
+<span>95th percentile <strong style="color: #ECEEF2; font-weight: 800">44,470</strong></span>
+<span>24 bins of 402 DPS</span>
+</div>
+</section>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<section aria-labelledby="el-title" style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px"><h2 id="el-title" style="margin: 0; font-size: 16px; font-weight: 800">Damage by element</h2><span style="color: #9AA1AE; font-size: 12px">share of 41,280 DPS</span></div>
+<div role="img" aria-label="Damage by element: Electro 44.1%, Pyro 37.6%, Hydro 16.9%, Physical 1.4%" style="display: flex; gap: 2px; height: 16px; border-radius: 8px; overflow: hidden">
+<sc-for list="{{elements}}" as="e" hint-placeholder-count="4"><span style="width: {{e.w}}; background: {{e.c}}"></span></sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 18px; font-size: 13px">
+<sc-for list="{{elements}}" as="e" hint-placeholder-count="4"><span style="display: flex; align-items: center; gap: 8px; min-width: 0"><span aria-hidden="true" style="flex: 0 0 8px; height: 8px; border-radius: 50%; background: {{e.c}}"></span><span style="flex: 1; min-width: 0">{{e.n}}</span><strong style="font-weight: 800">{{e.w}}</strong><span style="flex: 0 0 52px; text-align: right; color: #9AA1AE">{{e.v}}</span></span></sc-for>
+</div>
+<div style="color: #9AA1AE; font-size: 12px">Overloaded counts as Pyro, Electro-Charged as Electro</div>
+</section>
+<section aria-labelledby="rx-title" style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px"><h2 id="rx-title" style="margin: 0; font-size: 16px; font-weight: 800">Reactions</h2><span style="color: #9AA1AE; font-size: 12px">per 21.0 s rotation · average</span></div>
+<div role="img" aria-label="Reactions per rotation: Overloaded 14, Electro-Charged 11, Vaporize 9" style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{reactions}}" as="r" hint-placeholder-count="3">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 13px">
+<span style="flex: 0 0 120px; font-weight: 600">{{r.n}}</span>
+<span style="flex: 1; min-width: 0; height: 10px; border-radius: 5px; background: #111317; overflow: hidden"><span style="display: block; width: {{r.w}}; height: 10px; border-radius: 5px; background: {{r.c}}"></span></span>
+<strong style="flex: 0 0 28px; text-align: right; font-weight: 800">{{r.v}}</strong>
+</div>
+</sc-for>
+</div>
+<div style="color: #9AA1AE; font-size: 12px">34 per rotation · Vaporize comes from Pyronado on Xingqiu's Hydro</div>
+</section>
+</div>
+</div>
+<section aria-labelledby="pc-title" style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px"><h2 id="pc-title" style="margin: 0; font-size: 16px; font-weight: 800">Per character</h2><span style="color: #9AA1AE; font-size: 12px">per 21.0 s rotation · average of 1000 iterations</span></div>
+<div style="overflow-x: auto">
+<table class="pt" aria-labelledby="pc-title">
+<thead><tr><th scope="col" style="width: 26%">Character</th><th scope="col" style="width: 11%; text-align: right">DPS</th><th scope="col" style="width: 17%">Share</th><th scope="col" style="width: 12%; text-align: right">Field time</th><th scope="col" style="width: 9%; text-align: right">Actions</th><th scope="col" style="width: 14%; text-align: right">Reactions triggered</th><th scope="col" style="width: 11%; text-align: right">Burst ready %</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="cc"><span class="pf" aria-hidden="true" style="background: #261E3A; color: #A77BF3"><span style="opacity: 0.5">RS</span></span><span class="cn"><span>Raiden Shogun</span><span class="cs">C2 · Engulfing Lightning R1</span></span></span></th><td style="text-align: right; font-weight: 800">18,990</td><td><span class="sh"><span class="tk"><span style="display: block; width: 46%; height: 6px; border-radius: 3px; background: #A77BF3"></span></span>46.0%</span></td><td style="text-align: right">9.4 s<span class="mu">45%</span></td><td style="text-align: right">12</td><td style="text-align: right">15<span class="mu">OL 8 · EC 7</span></td><td style="text-align: right">100%</td></tr>
+<tr><th scope="row"><span class="cc"><span class="pf" aria-hidden="true" style="background: #3A1F1A; color: #FF6B4A"><span style="opacity: 0.5">XL</span></span><span class="cn"><span>Xiangling</span><span class="cs">C6 · The Catch R5</span></span></span></th><td style="text-align: right; font-weight: 800">13,210</td><td><span class="sh"><span class="tk"><span style="display: block; width: 32%; height: 6px; border-radius: 3px; background: #FF6B4A"></span></span>32.0%</span></td><td style="text-align: right">6.3 s<span class="mu">30%</span></td><td style="text-align: right">6</td><td style="text-align: right">13<span class="mu">OL 5 · Vape 8</span></td><td style="text-align: right">100%</td></tr>
+<tr><th scope="row"><span class="cc"><span class="pf" aria-hidden="true" style="background: #172A42; color: #4C9BFF"><span style="opacity: 0.5">XQ</span></span><span class="cn"><span>Xingqiu</span><span class="cs">C6 · Sacrificial Sword R5</span></span></span></th><td style="text-align: right; font-weight: 800">7,840</td><td><span class="sh"><span class="tk"><span style="display: block; width: 19%; height: 6px; border-radius: 3px; background: #4C9BFF"></span></span>19.0%</span></td><td style="text-align: right">3.1 s<span class="mu">15%</span></td><td style="text-align: right">3</td><td style="text-align: right">4<span class="mu">EC 4</span></td><td style="text-align: right">99.2%</td></tr>
+<tr><th scope="row"><span class="cc"><span class="pf" aria-hidden="true" style="background: #3A1F1A; color: #FF6B4A"><span style="opacity: 0.5">BN</span></span><span class="cn"><span>Bennett</span><span class="cs">C5 · Aquila Favonia R1</span></span></span></th><td style="text-align: right; font-weight: 800">1,240</td><td><span class="sh"><span class="tk"><span style="display: block; width: 3%; height: 6px; border-radius: 3px; background: #FF6B4A"></span></span>3.0%</span></td><td style="text-align: right">2.2 s<span class="mu">10%</span></td><td style="text-align: right">3</td><td style="text-align: right">2<span class="mu">OL 1 · Vape 1</span></td><td style="text-align: right">100%</td></tr>
+</tbody>
+<tfoot><tr><th scope="row">Team</th><td style="text-align: right">41,280</td><td>100%</td><td style="text-align: right">21.0 s</td><td style="text-align: right">24</td><td style="text-align: right">34</td><td style="text-align: right">99.8%<span class="mu">avg</span></td></tr></tfoot>
+</table>
+</div>
+<div style="color: #9AA1AE; font-size: 12px">OL Overloaded · EC Electro-Charged · Vape Vaporize · Burst ready %: share of iterations where the burst had full energy at its scripted cast</div>
+</section>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: stretch">
+<section aria-labelledby="dot-title" style="flex: 1.6 1 560px; min-width: 0; background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px; overflow-x: auto">
+<div style="min-width: 520px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px"><h2 id="dot-title" style="margin: 0; font-size: 16px; font-weight: 800">Damage over time</h2><span style="color: #9AA1AE; font-size: 12px">damage per half second</span></div>
+<div style="min-width: 520px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex">
+<div aria-hidden="true" style="flex: 0 0 88px; position: relative; height: 150px; color: #9AA1AE; font-size: 11px">
+<span style="position: absolute; right: 10px; top: 7px">75k</span>
+<span style="position: absolute; right: 10px; top: 52px">50k</span>
+<span style="position: absolute; right: 10px; top: 98px">25k</span>
+<span style="position: absolute; right: 10px; bottom: -7px">0</span>
+</div>
+<div role="img" aria-label="Damage per half second across the 21.0 s rotation, 42 bars. Between 6k and 22k per half second before 13 s, a 76.2k spike at 13.0 s when Raiden's burst lands, then 25k to 38k per half second until 20 s. The burst window from 13 to 20 s deals 56% of rotation damage." style="flex: 1; min-width: 0; position: relative; height: 150px; display: flex; align-items: flex-end; gap: 2px; border-bottom: 1px solid #2C313B">
+<span aria-hidden="true" style="position: absolute; left: 61.9%; width: 33.33%; top: 0; bottom: 0; border-radius: 6px 6px 0 0; background: rgba(167,123,243,0.10)"></span>
+<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 14px; border-top: 1px dashed #2C313B"></span>
+<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 59px; border-top: 1px dashed #2C313B"></span>
+<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 105px; border-top: 1px dashed #2C313B"></span>
+<sc-for list="{{dot}}" as="b" hint-placeholder-count="42"><span style="position: relative; flex: 1; height: {{b.h}}; background: {{b.c}}; border-radius: 2px 2px 0 0"></span></sc-for>
+<span aria-hidden="true" style="position: absolute; right: calc(4.76% + 6px); top: 22px; color: #C9B3F7; font-size: 11px; font-weight: 800; white-space: nowrap">Raiden burst · 13–20 s</span>
+</div>
+</div>
+<div style="display: flex"><span style="flex: 0 0 88px"></span><div aria-hidden="true" style="flex: 1; position: relative; height: 16px; color: #9AA1AE; font-size: 11px"><sc-for list="{{ticks}}" as="t" hint-placeholder-count="8"><span style="position: absolute; left: {{t.l}}; transform: {{t.tf}}; white-space: nowrap">{{t.label}}</span></sc-for></div></div>
+</div>
+<div style="min-width: 520px; color: #9AA1AE; font-size: 12px">Peak 76.2k at 13.0 s · Raiden's burst window deals 56% of rotation damage</div>
+<div style="min-width: 520px; border-top: 1px solid #2C313B; padding-top: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px"><h2 style="margin: 0; font-size: 15px; font-weight: 800">Field time</h2><span style="color: #9AA1AE; font-size: 12px">4 swaps per rotation · swap delay 12 frames</span></div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{lanes}}" as="l" hint-placeholder-count="4">
+<div style="display: flex; align-items: center">
+<span style="flex: 0 0 88px; display: flex; flex-direction: column; line-height: 1.25"><span style="font-size: 13px; font-weight: 600">{{l.name}}</span><span style="color: #9AA1AE; font-size: 11px">{{l.total}}</span></span>
+<div role="img" aria-label="{{l.aria}}" style="flex: 1; min-width: 0; position: relative; height: 30px; border-radius: 8px; background: #111317">
+<sc-for list="{{l.segs}}" as="s" hint-placeholder-count="2"><span style="position: absolute; left: {{s.l}}; width: {{s.w}}; top: 3px; height: 24px; box-sizing: border-box; padding: 5px 6px; border-radius: 6px; border-right: 2px solid #111317; background: {{l.elc}}; color: #111317; font-size: 11px; font-weight: 800; overflow: hidden; white-space: nowrap">{{s.label}}</span></sc-for>
+</div>
+</div>
+</sc-for>
+<span aria-hidden="true" style="position: absolute; top: -4px; bottom: -4px; left: calc(88px + (100% - 88px) * 0.619); border-left: 1px dashed #A77BF3"></span>
+<span aria-hidden="true" style="position: absolute; top: -4px; bottom: -4px; left: calc(88px + (100% - 88px) * 0.9524); border-left: 1px dashed #A77BF3"></span>
+</div>
+<div style="display: flex"><span style="flex: 0 0 88px"></span><div aria-hidden="true" style="flex: 1; position: relative; height: 16px; color: #9AA1AE; font-size: 11px"><sc-for list="{{ticks}}" as="t" hint-placeholder-count="8"><span style="position: absolute; left: {{t.l}}; transform: {{t.tf}}; white-space: nowrap">{{t.label}}</span></sc-for></div></div>
+</div>
+</section>
+<section aria-labelledby="log-title" style="flex: 1 1 400px; min-width: 0; background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px"><h2 id="log-title" style="margin: 0; font-size: 16px; font-weight: 800">Event log</h2><a href="#" style="color: #3CCF9E; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; min-height: 28px">Open full log<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8"></path></svg></a></div>
+<div role="group" aria-label="Filter events" style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{chips}}" as="c" hint-placeholder-count="5"><button aria-pressed="{{c.on}}" style="height: 32px; padding: 0 12px; border-radius: 8px; border: 1px solid {{c.bd}}; background: {{c.bg}}; color: {{c.fg}}; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="display: {{c.dd}}; width: 8px; height: 8px; border-radius: 50%; background: {{c.dot}}"></span>{{c.t}}</button></sc-for>
+</div>
+<div style="background: #0C0E11; border-radius: 10px; padding: 8px 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; overflow-x: auto">
+<div aria-hidden="true" style="min-width: 420px; display: flex; gap: 12px; padding: 2px 12px 6px 15px; color: #9AA1AE; font-size: 11px; white-space: nowrap"><span style="flex: 0 0 5ch; text-align: right">frame</span><span style="flex: 0 0 7ch">time</span><span style="flex: 0 0 9ch">character</span><span style="flex: 1; min-width: 0">event</span><span style="flex: 0 0 6ch; text-align: right">damage</span></div>
+<ol aria-label="Event log excerpt, 12.30 to 13.63 s" style="list-style: none; margin: 0; padding: 0; min-width: 420px">
+<sc-for list="{{log}}" as="e" hint-placeholder-count="10">
+<li style="height: 28px; display: flex; align-items: center; gap: 12px; padding: 0 12px; border-left: 3px solid {{e.tc}}; background: {{e.bg}}; white-space: nowrap">
+<span style="flex: 0 0 5ch; text-align: right; color: #9AA1AE">{{e.f}}</span>
+<span style="flex: 0 0 7ch; color: #9AA1AE">{{e.t}}</span>
+<span style="flex: 0 0 9ch; color: {{e.cc}}">{{e.ch}}</span>
+<span style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; color: #ECEEF2">{{e.ev}}</span>
+<span style="flex: 0 0 6ch; text-align: right; font-weight: 500; color: {{e.dc}}">{{e.d}}</span>
+</li>
+</sc-for>
+</ol>
+</div>
+<div style="color: #9AA1AE; font-size: 12px">From the debug iteration (seed 1734) · 1,962 events in total</div>
+</section>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1560}}'>
+class Component extends DCLogic {
+renderVals() {
+const hc = [3, 5, 10, 14, 25, 33, 45, 54, 66, 77, 83, 90, 86, 82, 75, 64, 52, 43, 32, 25, 17, 10, 7, 2];
+const hist = hc.map((n, i) => ({ h: (n / 90 * 86).toFixed(1) + '%', c: i >= 7 && i <= 16 ? '#3CCF9E' : '#2A7A60' }));
+const dv = [9.2, 14.6, 7.8, 12.4, 9.1, 11.8, 10.2, 8.3, 6.4, 9.7, 7.6, 6.1, 11.6, 17.3, 20.1, 18.7, 21.9, 19.4, 17.8, 21.0, 17.2, 15.6, 14.2, 17.3, 13.5, 18.0, 76.2, 29.1, 31.0, 37.5, 26.0, 35.2, 38.3, 27.6, 33.0, 36.1, 27.4, 34.0, 29.9, 24.9, 15.0, 8.9];
+const dot = dv.map((v, i) => ({ h: (v / 76.2 * 92).toFixed(1) + '%', c: i >= 26 && i <= 39 ? '#A77BF3' : '#7A8291' }));
+const T = 21, p = (s) => (s / T * 100).toFixed(2) + '%';
+const ticks = [];
+for (let s = 0; s <= 21; s += 3) ticks.push({ l: p(s), label: s + ' s', tf: s === 0 ? 'none' : s === 21 ? 'translateX(-100%)' : 'translateX(-50%)' });
+const seg = (a, b, label) => ({ l: p(a), w: p(b - a), label });
+const TC = { dmg: '#C4C9D2', rx: '#5FA8D3', en: '#3CCF9E', bf: '#E8B04B' };
+const CC = { Raiden: '#A77BF3', Xiangling: '#FF6B4A', Xingqiu: '#4C9BFF', Bennett: '#FF6B4A' };
+const ev = (f, t, ch, e, d, k, hi) => ({ f, t, ch, cc: CC[ch], ev: e, d: d || '—', dc: d ? '#ECEEF2' : '#9AA1AE', tc: TC[k], bg: hi ? 'rgba(167,123,243,0.12)' : 'transparent' });
+const chip = (t, dot, on) => ({ t, on: on ? 'true' : 'false', dot: dot || 'transparent', dd: dot ? 'inline-block' : 'none', bd: on ? '#3CCF9E' : '#2C313B', bg: on ? '#17342B' : 'transparent', fg: on ? '#ECEEF2' : '#C4C9D2' });
+return {
+kpis: [
+{ label: 'Team DPS', value: '41,280', sub: '±1,940 standard deviation', fs: '30px', vc: '#ECEEF2' },
+{ label: 'Min', value: '36,410', sub: 'worst iteration · −11.8% vs mean', fs: '30px', vc: '#ECEEF2' },
+{ label: 'Max', value: '46,050', sub: 'best iteration · +11.6% vs mean', fs: '30px', vc: '#ECEEF2' },
+{ label: 'Energy', value: 'All bursts ready', sub: 'lowest: Xingqiu, 99.2% on time', fs: '20px', vc: '#3CCF9E' },
+{ label: 'Failed actions', value: '0.4 s', sub: 'per rotation · mostly swap cooldown', fs: '30px', vc: '#ECEEF2' }
+],
+hist,
+elements: [
+{ n: 'Electro', c: '#A77BF3', w: '44.1%', v: '18,200' },
+{ n: 'Pyro', c: '#FF6B4A', w: '37.6%', v: '15,520' },
+{ n: 'Hydro', c: '#4C9BFF', w: '16.9%', v: '6,980' },
+{ n: 'Physical', c: '#C4C9D2', w: '1.4%', v: '580' }
+],
+reactions: [
+{ n: 'Overloaded', c: '#FF6B4A', w: '100%', v: '14' },
+{ n: 'Electro-Charged', c: '#A77BF3', w: '78.6%', v: '11' },
+{ n: 'Vaporize', c: '#4C9BFF', w: '64.3%', v: '9' }
+],
+dot,
+ticks,
+lanes: [
+{ name: 'Raiden', total: '9.4 s · 45%', elc: '#A77BF3', segs: [seg(0, 0.9, 'E'), seg(12.5, 21, 'Q · N3C ×2 · N2')], aria: 'Raiden on field 0.0 to 0.9 s and 12.5 to 21.0 s, 9.4 s in total' },
+{ name: 'Xiangling', total: '6.3 s · 30%', elc: '#FF6B4A', segs: [seg(6.2, 12.5, 'N · Q · E · N3')], aria: 'Xiangling on field 6.2 to 12.5 s, 6.3 s in total' },
+{ name: 'Xingqiu', total: '3.1 s · 15%', elc: '#4C9BFF', segs: [seg(0.9, 4.0, 'E · Q · N')], aria: 'Xingqiu on field 0.9 to 4.0 s, 3.1 s in total' },
+{ name: 'Bennett', total: '2.2 s · 10%', elc: '#FF6B4A', segs: [seg(4.0, 6.2, 'Q · N · E')], aria: 'Bennett on field 4.0 to 6.2 s, 2.2 s in total' }
+],
+chips: [chip('All', '', 1), chip('Damage', TC.dmg), chip('Reactions', TC.rx), chip('Energy', TC.en), chip('Buffs', TC.bf)],
+log: [
+ev('738', '12.30 s', 'Xiangling', 'Guoba flame hit', '3,860', 'dmg'),
+ev('745', '12.42 s', 'Raiden', 'Energy +2.4 (particles)', '', 'en'),
+ev('756', '12.60 s', 'Raiden', 'Burst cast, 60 Resolve', '', 'bf'),
+ev('757', '12.62 s', 'Raiden', 'Emblem 4pc: burst +67%', '', 'bf'),
+ev('780', '13.00 s', 'Raiden', 'Musou Shinsetsu hit', '52,840', 'dmg', 1),
+ev('780', '13.00 s', 'Raiden', 'Electro-Charged', '3,180', 'rx'),
+ev('795', '13.25 s', 'Xiangling', 'Pyronado hit', '6,210', 'dmg'),
+ev('796', '13.27 s', 'Raiden', 'Overloaded', '9,840', 'rx'),
+ev('812', '13.53 s', 'Xingqiu', 'Rain sword hit', '2,460', 'dmg'),
+ev('818', '13.63 s', 'Raiden', 'Musou Isshin N1', '11,870', 'dmg')
+]
+};
+}
+}
+</script>
+</body>
+</html>

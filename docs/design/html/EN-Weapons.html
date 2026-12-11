@@ -1,0 +1,169 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0}
+a{color:#9AA1AE;text-decoration:none}a:hover{color:#ECEEF2}
+button{font-family:inherit;cursor:pointer}
+input,textarea{font-family:inherit}
+input::placeholder{color:#9AA1AE}
+</style>
+</head><body><template id="tpl">
+
+<div style="min-height: 980px; background: #111317; color: #ECEEF2; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-variant-numeric: tabular-nums; display: flex; flex-wrap: wrap">
+<nav aria-label="Main navigation" style="flex: 0 0 84px; background: #0C0E11; border-right: 1px solid #22262E; padding: 16px 8px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="margin-bottom: 14px"><path d="M12 2l8 10-8 10-8-10z" fill="none" stroke="#3CCF9E" stroke-width="2"></path><path d="M12 7l4 5-4 5-4-5z" fill="#3CCF9E"></path></svg>
+<a href="EN-Teams.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"></path><path d="M16 4.5a3.5 3.5 0 010 7M18 14.8c2 .8 3.2 2.6 3.5 5.2"></path></svg>Teams</a>
+<a href="EN-Characters.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4.2 4-6.5 8-6.5s7 2.3 8 6.5"></path></svg>Characters</a>
+<a href="EN-Artifacts.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M12 3c2 2.5 2 4.5 0 6-2-1.5-2-3.5 0-6zM21 12c-2.5 2-4.5 2-6 0 1.5-2 3.5-2 6 0zM12 21c-2-2.5-2-4.5 0-6 2 1.5 2 3.5 0 6zM3 12c2.5-2 4.5-2 6 0-1.5 2-3.5 2-6 0z"></path></svg>Artifacts</a>
+<a href="EN-Weapons.html" aria-current="page" style="width: 68px; height: 60px; border-radius: 12px; background: #17342B; color: #3CCF9E; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 3.5L20.5 3.5 20.5 9.5 9 21 3 15z"></path><path d="M6 12l6 6"></path></svg>Weapons</a>
+<a href="EN-Workshop-Character.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 006 21h12a1.7 1.7 0 001.5-2.5L14 9V3"></path><path d="M7.5 15h9"></path></svg>Workshop</a>
+<a href="EN-Settings.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600; margin-top: auto"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Settings</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 20px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<header style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px">
+<div style="flex: 1 1 240px; min-width: 0">
+<h1 style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em">Weapons</h1>
+<div style="color: #9AA1AE; font-size: 13px; margin-top: 2px">96 weapons · Database 1</div>
+</div>
+<label style="flex: 0 1 280px; min-width: 180px; height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 12px; border: 1px solid #2C313B; background: #111317; color: #9AA1AE; display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input type="search" aria-label="Search weapons" placeholder="Weapon or character name" style="flex: 1; min-width: 0; height: 40px; border: 0; background: transparent; color: #ECEEF2; font-size: 14px"></label>
+<button aria-haspopup="listbox" style="height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid #2C313B; background: transparent; color: #ECEEF2; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px">Sort: rarity<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="color: #9AA1AE"><path d="M6 9l6 6 6-6"></path></svg></button>
+<button style="height: 44px; padding: 0 18px; border-radius: 12px; border: 0; background: #3CCF9E; color: #0B1A14; font-size: 14px; font-weight: 800; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"></path></svg>Add weapon</button>
+</header>
+<section aria-label="Filters" style="background: #181B21; border-radius: 14px; padding: 12px 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span id="f-type" style="color: #9AA1AE; font-size: 12px; font-weight: 600">Type</span>
+<div role="group" aria-labelledby="f-type" style="display: flex; flex-wrap: wrap; padding: 3px; border-radius: 10px; background: #111317">
+<sc-for list="{{types}}" as="t" hint-placeholder-count="6">
+<button aria-pressed="{{t.on}}" style="height: 34px; padding: 0 12px; border-radius: 8px; border: 0; background: {{t.bg}}; color: {{t.fg}}; font-size: 13px; font-weight: 600">{{t.t}}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span id="f-rarity" style="color: #9AA1AE; font-size: 12px; font-weight: 600">Rarity</span>
+<div role="group" aria-labelledby="f-rarity" style="display: flex; gap: 6px">
+<sc-for list="{{rarities}}" as="r" hint-placeholder-count="3">
+<button aria-pressed="{{r.on}}" style="height: 36px; padding: 0 12px; border-radius: 18px; border: 1px solid {{r.bd}}; background: {{r.bg}}; color: {{r.fg}}; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 2px; background: {{r.c}}"></span>{{r.t}}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span id="f-eq" style="color: #9AA1AE; font-size: 12px; font-weight: 600">Equipped</span>
+<div role="radiogroup" aria-labelledby="f-eq" style="display: flex; padding: 3px; border-radius: 10px; background: #111317">
+<sc-for list="{{equip}}" as="q" hint-placeholder-count="3">
+<button role="radio" aria-checked="{{q.on}}" style="height: 34px; padding: 0 12px; border-radius: 8px; border: 0; background: {{q.bg}}; color: {{q.fg}}; font-size: 13px; font-weight: 600">{{q.t}}</button>
+</sc-for>
+</div>
+</div>
+<span style="margin-left: auto; color: #9AA1AE; font-size: 12px">Stats at current level · R = refinement</span>
+</section>
+<section aria-label="Weapon list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px">
+<sc-for list="{{weapons}}" as="w" hint-placeholder-count="12">
+<article style="background: #181B21; border: 1px solid #2C313B; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column">
+<div style="height: 4px; background: {{w.rar}}"></div>
+<div style="flex: 1; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 6px">
+<span style="flex: 1; min-width: 0; color: #9AA1AE; font-size: 12px; font-weight: 600">{{w.type}} · {{w.stars}}</span>
+<span style="display: {{w.wsD}}; height: 22px; padding: 0 8px; border-radius: 6px; background: #17342B; color: #3CCF9E; font-size: 12px; font-weight: 800; align-items: center">Workshop</span>
+<span style="height: 22px; padding: 0 8px; border-radius: 6px; background: #20242C; color: #C4C9D2; font-size: 12px; font-weight: 600; display: inline-flex; align-items: center">Lv 90/90</span>
+<span style="height: 22px; padding: 0 8px; border-radius: 6px; background: #20242C; font-size: 12px; font-weight: 800; display: inline-flex; align-items: center">{{w.ref}}</span>
+</div>
+<h2 style="margin: 0; font-size: 16px; font-weight: 800; line-height: 1.25">{{w.name}}</h2>
+<div style="display: flex; align-items: baseline; gap: 6px"><span style="font-size: 28px; font-weight: 800; line-height: 1; letter-spacing: -0.01em">{{w.atk}}</span><span style="color: #9AA1AE; font-size: 12px; font-weight: 600">Base ATK</span></div>
+<div style="display: flex; justify-content: space-between; gap: 8px; border-top: 1px solid #2C313B; padding-top: 8px; font-size: 13px"><span style="color: #9AA1AE">{{w.sk}}</span><strong style="font-weight: 800">{{w.sv}}</strong></div>
+<div style="color: #9AA1AE; font-size: 12px; line-height: 1.45">{{w.passive}}</div>
+<div style="margin-top: auto; border-top: 1px solid #2C313B; padding-top: 8px; display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: {{w.eqc}}"><span aria-hidden="true" style="display: {{w.eqD}}; flex: 0 0 8px; height: 8px; border-radius: 50%; background: {{w.elc}}"></span>{{w.eq}}</div>
+</div>
+</article>
+</sc-for>
+</section>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px">
+<span style="color: #9AA1AE; font-size: 13px">Showing 12 of 96</span>
+<button style="height: 40px; padding: 0 16px; border-radius: 10px; border: 1px solid #2C313B; background: transparent; color: #ECEEF2; font-size: 13px; font-weight: 600">Show 84 more</button>
+</div>
+</main>
+</div>
+</template><div id="mount"></div><script>
+class DCLogic {}
+
+class Component extends DCLogic {
+renderVals() {
+const R = { 5: '#E8B04B', 4: '#A982E0', 3: '#5FA8D3' };
+const EC = { Raiden: '#A77BF3', Bennett: '#FF6B4A', 'Beta character A': '#4C9BFF', Xiangling: '#FF6B4A', Xingqiu: '#4C9BFF', Ayaka: '#8FD6F0', Sucrose: '#5ED8B4', Fischl: '#A77BF3', Diona: '#8FD6F0', Zhongli: '#F2C04D' };
+const seg = (t, on) => ({ t, on: on ? 'true' : 'false', bg: on ? '#20242C' : 'transparent', fg: on ? '#ECEEF2' : '#9AA1AE' });
+const pill = (t, c, on) => ({ t, c, on: on ? 'true' : 'false', bd: on ? '#3CCF9E' : '#2C313B', bg: on ? '#17342B' : 'transparent', fg: on ? '#ECEEF2' : '#C4C9D2' });
+const w = (name, type, rar, ref, atk, sk, sv, passive, who, ws) => ({
+name, type, stars: rar + '★', rar: R[rar], ref, atk, sk, sv, passive,
+eq: who ? 'Equipped by ' + who : 'Unequipped', eqc: who ? '#C4C9D2' : '#9AA1AE', eqD: who ? 'block' : 'none', elc: who ? EC[who] : 'transparent',
+wsD: ws ? 'inline-flex' : 'none'
+});
+return {
+types: [seg('All', 1), seg('Sword', 0), seg('Claymore', 0), seg('Polearm', 0), seg('Catalyst', 0), seg('Bow', 0)],
+rarities: [pill('5★', '#E8B04B', 1), pill('4★', '#A982E0', 1), pill('3★', '#5FA8D3', 1)],
+equip: [seg('All', 1), seg('Equipped', 0), seg('Unequipped', 0)],
+weapons: [
+w('Engulfing Lightning', 'Polearm', 5, 'R1', '608', 'Energy Recharge', '55.1%', 'Turns Energy Recharge above 100% into extra ATK; a burst gives some energy back.', 'Raiden'),
+w('Aquila Favonia', 'Sword', 5, 'R1', '674', 'Physical DMG Bonus', '41.3%', 'Flat ATK bonus; taking a hit heals the wielder and damages foes nearby.', 'Bennett'),
+w('Beta weapon', 'Catalyst', 5, 'R1', '542', 'CRIT DMG', '88.2%', 'Custom: Hydro DMG up for 10 s after a skill. Values from beta notes, not verified.', 'Beta character A', 1),
+w('The Catch', 'Polearm', 4, 'R5', '510', 'Energy Recharge', '45.9%', 'Raises burst damage and the CRIT Rate of bursts.', 'Xiangling'),
+w('Sacrificial Sword', 'Sword', 4, 'R5', '454', 'Energy Recharge', '61.3%', 'A skill hit may reset the skill cooldown.', 'Xingqiu'),
+w('Iron Sting', 'Sword', 4, 'R5', '510', 'Elemental Mastery', '165', 'Elemental hits stack a short all-damage bonus.', ''),
+w('Amenoma Kageuchi', 'Sword', 4, 'R5', '454', 'ATK', '55.1%', 'Skills plant seeds that turn into burst energy after a burst.', 'Ayaka'),
+w('Sacrificial Fragments', 'Catalyst', 4, 'R3', '454', 'Elemental Mastery', '221', 'A skill hit may reset the skill cooldown.', 'Sucrose'),
+w('The Stringless', 'Bow', 4, 'R5', '510', 'Elemental Mastery', '165', 'Raises skill and burst damage.', 'Fischl'),
+w('Sacrificial Bow', 'Bow', 4, 'R3', '565', 'Energy Recharge', '30.6%', 'A skill hit may reset the skill cooldown.', 'Diona'),
+w('Favonius Lance', 'Polearm', 4, 'R2', '565', 'Energy Recharge', '30.6%', 'CRIT hits can drop particles that restore energy.', ''),
+w('Black Tassel', 'Polearm', 3, 'R5', '354', 'HP', '46.9%', 'Extra damage against slimes.', 'Zhongli')
+] };
+}
+}
+
+window.__missing = [];
+window.__noHint = 0;
+const vals = new Component().renderVals();
+function lookup(p, scope) {
+  const parts = p.trim().split('.');
+  if (!(parts[0] in scope)) { window.__missing.push(p.trim()); return undefined; }
+  let cur = scope[parts[0]];
+  for (let i = 1; i < parts.length; i++) {
+    if (cur == null || !(parts[i] in Object(cur))) { window.__missing.push(p.trim()); return undefined; }
+    cur = cur[parts[i]];
+  }
+  return cur;
+}
+function sub(str, scope) { return str.replace(/\{\{([^}]*)\}\}/g, (m, p) => { const v = lookup(p, scope); return v == null ? '' : String(v); }); }
+function strip(s) { return s.replace(/^\s*\{\{|\}\}\s*$/g, ''); }
+function expand(node, scope) {
+  if (node.nodeType === 3) { if (node.textContent.includes('{{')) node.textContent = sub(node.textContent, scope); return [node]; }
+  if (node.nodeType !== 1) return [node];
+  const tag = node.tagName.toLowerCase();
+  if (tag === 'sc-for') {
+    if (!node.hasAttribute('hint-placeholder-count')) window.__noHint++;
+    const list = lookup(strip(node.getAttribute('list')), scope) || [];
+    const as = node.getAttribute('as');
+    const out = [];
+    for (const item of list) {
+      const s2 = Object.assign({}, scope); s2[as] = item;
+      for (const ch of Array.from(node.childNodes)) out.push(...expand(ch.cloneNode(true), s2));
+    }
+    return out;
+  }
+  if (tag === 'sc-if') {
+    const v = lookup(strip(node.getAttribute('value')), scope);
+    if (!v) return [];
+    const out = [];
+    for (const ch of Array.from(node.childNodes)) out.push(...expand(ch.cloneNode(true), scope));
+    return out;
+  }
+  for (const a of Array.from(node.attributes)) if (a.value.includes('{{')) node.setAttribute(a.name, sub(a.value, scope));
+  for (const k of Array.from(node.childNodes)) {
+    const res = expand(k, scope);
+    if (res.length === 1 && res[0] === k) continue;
+    for (const r of res) node.insertBefore(r, k);
+    node.removeChild(k);
+  }
+  return [node];
+}
+const frag = document.importNode(document.getElementById('tpl').content, true);
+const mount = document.getElementById('mount');
+for (const ch of Array.from(frag.childNodes)) for (const r of expand(ch, vals)) mount.appendChild(r);
+</script></body></html>

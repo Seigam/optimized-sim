@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>optimized-sim · Teams</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0}
+a{color:#9AA1AE;text-decoration:none}a:hover{color:#ECEEF2}
+button{font-family:inherit;cursor:pointer}
+input,textarea{font-family:inherit}
+input::placeholder{color:#9AA1AE}
+.rt{width:100%;min-width:760px;border-collapse:separate;border-spacing:0;overflow:clip;font-size:13px}
+.rt th,.rt td{padding:11px 10px;border-bottom:1px solid #2C313B;text-align:left;vertical-align:middle}
+.rt thead th{color:#9AA1AE;font-weight:600;font-size:12px}
+.rt tbody th{font-weight:600}
+.rt tbody tr:last-child th,.rt tbody tr:last-child td{border-bottom:0}
+.rt .vt{font-family:'JetBrains Mono',monospace;font-size:12px;padding:2px 7px;border-radius:7px;background:#20242C;color:#ECEEF2}
+.rt .mu{color:#9AA1AE;margin-left:6px}
+</style>
+</helmet>
+<div style="min-height: 920px; background: #111317; color: #ECEEF2; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-variant-numeric: tabular-nums; display: flex; flex-wrap: wrap">
+<nav aria-label="Main navigation" style="flex: 0 0 84px; background: #0C0E11; border-right: 1px solid #22262E; padding: 16px 8px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="margin-bottom: 14px"><path d="M12 2l8 10-8 10-8-10z" fill="none" stroke="#3CCF9E" stroke-width="2"></path><path d="M12 7l4 5-4 5-4-5z" fill="#3CCF9E"></path></svg>
+<a href="EN-Teams.dc.html" aria-current="page" style="width: 68px; height: 60px; border-radius: 12px; background: #17342B; color: #3CCF9E; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"></path><path d="M16 4.5a3.5 3.5 0 010 7M18 14.8c2 .8 3.2 2.6 3.5 5.2"></path></svg>Teams</a>
+<a href="EN-Characters.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4.2 4-6.5 8-6.5s7 2.3 8 6.5"></path></svg>Characters</a>
+<a href="EN-Artifacts.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M12 3c2 2.5 2 4.5 0 6-2-1.5-2-3.5 0-6zM21 12c-2.5 2-4.5 2-6 0 1.5-2 3.5-2 6 0zM12 21c-2-2.5-2-4.5 0-6 2 1.5 2 3.5 0 6zM3 12c2.5-2 4.5-2 6 0-1.5 2-3.5 2-6 0z"></path></svg>Artifacts</a>
+<a href="EN-Weapons.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 3.5L20.5 3.5 20.5 9.5 9 21 3 15z"></path><path d="M6 12l6 6"></path></svg>Weapons</a>
+<a href="EN-Workshop-Character.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 006 21h12a1.7 1.7 0 001.5-2.5L14 9V3"></path><path d="M7.5 15h9"></path></svg>Workshop</a>
+<a href="EN-Settings.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600; margin-top: auto"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Settings</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 20px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px">
+<header style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px">
+<div style="flex: 1 1 260px; min-width: 0">
+<div style="color: #9AA1AE; font-size: 13px">4 teams · Database 1</div>
+<h1 style="margin: 2px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em">Teams</h1>
+</div>
+<label style="position: relative; flex: 0 1 300px; min-width: 200px; height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 12px; border: 1px solid #2C313B; background: #111317; color: #9AA1AE; display: flex; align-items: center; gap: 8px">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Search teams</span>
+<input type="search" placeholder="Search teams or characters" style="flex: 1; min-width: 0; height: 40px; border: 0; background: transparent; color: #ECEEF2; font-size: 14px">
+</label>
+<button aria-haspopup="listbox" style="height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid #2C313B; background: transparent; color: #ECEEF2; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px"><span style="color: #9AA1AE">Sort:</span>last simulated<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9AA1AE" stroke-width="3" style="margin-left: 2px"><path d="M6 9l6 6 6-6"></path></svg></button>
+<button style="height: 44px; padding: 0 20px 0 16px; border-radius: 12px; border: 0; background: #3CCF9E; color: #0B1A14; font-size: 14px; font-weight: 800; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"></path></svg>New team</button>
+</header>
+<section aria-label="Teams" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 14px">
+<sc-for list="{{teams}}" as="t" hint-placeholder-count="4">
+<article style="min-width: 0; background: #181B21; border: 1px solid {{t.bd}}; box-shadow: {{t.ring}}; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<div>
+<div style="display: flex; align-items: flex-start; gap: 8px">
+<h2 style="flex: 1; min-width: 0; margin: 0; font-size: 16px; font-weight: 800">{{t.name}}</h2>
+<button role="checkbox" aria-checked="{{t.sel}}" aria-label="{{t.cmpLabel}}" style="flex: 0 0 32px; width: 32px; height: 32px; margin: -6px -6px 0 0; padding: 0; border: 0; border-radius: 8px; background: transparent; display: flex; align-items: center; justify-content: center"><span aria-hidden="true" style="width: 18px; height: 18px; box-sizing: border-box; border-radius: 5px; border: 2px solid {{t.boxBd}}; background: {{t.boxBg}}; color: {{t.tick}}; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></button>
+</div>
+<div style="margin-top: -4px; color: #9AA1AE; font-size: 12px">{{t.members}}</div>
+</div>
+<div aria-hidden="true" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px">
+<sc-for list="{{t.m}}" as="m" hint-placeholder-count="4"><span style="height: 58px; border-radius: 10px; background: {{m.tint}}; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 800; letter-spacing: -0.03em"><span style="color: {{m.elc}}; opacity: 0.5">{{m.init}}</span></span></sc-for>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: baseline; gap: 6px"><span style="font-size: 22px; font-weight: 800; letter-spacing: -0.01em; color: {{t.dpsC}}">{{t.dps}}</span><span style="color: #9AA1AE; font-size: 12px">{{t.unit}}</span></div>
+<div style="display: flex; align-items: flex-start; gap: 7px; color: {{t.stC}}; font-size: 12px; font-weight: 600; line-height: 1.4"><span aria-hidden="true" style="flex: 0 0 7px; height: 7px; margin-top: 5px; border-radius: 50%; background: {{t.stDot}}"></span>{{t.status}}</div>
+</div>
+<div role="img" aria-label="{{t.shareLabel}}" style="display: flex; gap: 2px; height: 6px; border-radius: 3px; overflow: hidden; background: {{t.track}}">
+<sc-for list="{{t.share}}" as="s" hint-placeholder-count="4"><span style="width: {{s.w}}; background: {{s.c}}"></span></sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{t.tags}}" as="g" hint-placeholder-count="2"><span style="height: 24px; padding: 0 8px; border-radius: 7px; background: {{g.bg}}; color: {{g.fg}}; font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap"><span aria-hidden="true" style="display: {{g.dd}}; width: 7px; height: 7px; border-radius: 50%; background: {{g.dot}}"></span>{{g.t}}</span></sc-for>
+</div>
+<div style="display: flex; gap: 8px; margin-top: auto">
+<a href="{{t.href}}" aria-label="{{t.openLabel}}" style="flex: 1; height: 40px; box-sizing: border-box; border-radius: 10px; border: 1px solid #2C313B; color: #ECEEF2; font-weight: 600; display: flex; align-items: center; justify-content: center">Open</a>
+<button aria-label="{{t.simLabel}}" style="flex: 1; height: 40px; border-radius: 10px; border: 0; background: #17342B; color: #3CCF9E; font-size: 14px; font-weight: 800">Simulate</button>
+</div>
+</article>
+</sc-for>
+<button style="min-height: 220px; box-sizing: border-box; padding: 16px; border: 1.5px dashed #3A404B; border-radius: 14px; background: transparent; color: #9AA1AE; font-size: 13px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px">
+<span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 12px; background: #181B21; color: #3CCF9E; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"></path></svg></span>
+<span style="color: #ECEEF2; font-size: 15px; font-weight: 800">New team</span>
+<span style="max-width: 190px; line-height: 1.5">Pick four characters from Database 1, or paste a gcsim config</span>
+</button>
+</section>
+<div role="region" aria-label="Compare teams" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 10px 10px 10px 16px; border-radius: 12px; background: #17342B">
+<span style="display: inline-flex; align-items: center; gap: 8px; font-weight: 800"><span aria-hidden="true" style="width: 18px; height: 18px; border-radius: 5px; background: #3CCF9E; color: #0B1A14; display: inline-flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>2 selected</span>
+<span style="color: #A9D9C7; font-size: 13px">Raiden National · Raiden Hypercarry — both run with the same seed and enemy</span>
+<span style="margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px">
+<button style="height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid #2E5E4D; background: transparent; color: #A9D9C7; font-size: 14px; font-weight: 600">Clear</button>
+<button style="height: 40px; padding: 0 16px; border-radius: 10px; border: 0; background: #3CCF9E; color: #0B1A14; font-size: 14px; font-weight: 800">Compare side by side</button>
+</span>
+</div>
+<section aria-labelledby="recent-title" style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px">
+<h2 id="recent-title" style="margin: 0; font-size: 16px; font-weight: 800">Recent simulations</h2>
+<span style="color: #9AA1AE; font-size: 12px">Last 6 runs across all teams · sample data</span>
+</div>
+<div style="overflow-x: auto">
+<table class="rt" aria-labelledby="recent-title">
+<thead><tr><th scope="col" style="width: 22%">Team</th><th scope="col" style="width: 15%">When</th><th scope="col" style="width: 11%; text-align: right">Iterations</th><th scope="col" style="width: 14%; text-align: right">Team DPS</th><th scope="col" style="width: 18%; text-align: right">Change vs previous run</th><th scope="col" style="width: 20%; padding-left: 24px">Script version</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="EN-Results.dc.html" style="color: #ECEEF2">Raiden National</a></th><td>Today, 13:20</td><td style="text-align: right">1000</td><td style="text-align: right; font-weight: 800">41,280</td><td style="text-align: right; color: #3CCF9E; font-weight: 600">+1.8%</td><td style="padding-left: 24px"><span class="vt">v12</span><span class="mu">current</span></td></tr>
+<tr><th scope="row"><a href="EN-Results.dc.html" style="color: #ECEEF2">Raiden National</a></th><td>Today, 12:47</td><td style="text-align: right">1000</td><td style="text-align: right; font-weight: 800">40,550</td><td style="text-align: right; color: #F2706A; font-weight: 600">−2.3%</td><td style="padding-left: 24px"><span class="vt">v11</span></td></tr>
+<tr><th scope="row"><a href="#" style="color: #ECEEF2">Ayaka Freeze</a></th><td>Today, 12:04</td><td style="text-align: right">1000</td><td style="text-align: right; font-weight: 800">38,900</td><td style="text-align: right; color: #3CCF9E; font-weight: 600">+0.6%</td><td style="padding-left: 24px"><span class="vt">v7</span><span class="mu">current</span></td></tr>
+<tr><th scope="row"><a href="#" style="color: #ECEEF2">Raiden Hypercarry</a></th><td>Yesterday, 21:15</td><td style="text-align: right">1000</td><td style="text-align: right; font-weight: 800">36,120</td><td style="text-align: right; color: #3CCF9E; font-weight: 600">+4.2%</td><td style="padding-left: 24px"><span class="vt">v5</span><span class="mu">current · Workshop buff</span></td></tr>
+<tr><th scope="row"><a href="#" style="color: #ECEEF2">Raiden Hypercarry</a></th><td>Yesterday, 20:51</td><td style="text-align: right">500</td><td style="text-align: right; font-weight: 800">34,660</td><td style="text-align: right; color: #9AA1AE">First run</td><td style="padding-left: 24px"><span class="vt">v4</span></td></tr>
+<tr><th scope="row"><a href="#" style="color: #ECEEF2">Ayaka Freeze</a></th><td>9 Dec, 18:30</td><td style="text-align: right">1000</td><td style="text-align: right; font-weight: 800">38,670</td><td style="text-align: right; color: #9AA1AE">First run</td><td style="padding-left: 24px"><span class="vt">v6</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":920}}'>
+class Component extends DCLogic {
+renderVals() {
+const E = { Electro: ['#A77BF3', '#261E3A'], Pyro: ['#FF6B4A', '#3A1F1A'], Hydro: ['#4C9BFF', '#172A42'], Cryo: ['#8FD6F0', '#16303A'], Anemo: ['#5ED8B4', '#15332B'], Geo: ['#F2C04D', '#3A3016'], Dendro: ['#9BD14B', '#22331A'] };
+const m = (init, el) => ({ init, elc: E[el][0], tint: E[el][1] });
+const s = (w, el) => ({ w: w + '%', c: E[el][0] });
+const TAG = { plain: ['#20242C', '#C4C9D2', ''], ws: ['#17342B', '#A9D9C7', '#3CCF9E'], ext: ['#20242C', '#C4C9D2', '#F2B84B'] };
+const g = (t, k) => ({ t, bg: TAG[k][0], fg: TAG[k][1], dot: TAG[k][2] || 'transparent', dd: TAG[k][2] ? 'inline-block' : 'none' });
+const ST = { stale: ['#F2B84B', '#F2B84B'], fresh: ['#9AA1AE', '#3CCF9E'], none: ['#9AA1AE', '#7A8291'] };
+const team = (o) => Object.assign(o, {
+stC: ST[o.st][0], stDot: ST[o.st][1],
+sel: o.selected ? 'true' : 'false',
+bd: o.selected ? '#3CCF9E' : '#2C313B',
+ring: o.selected ? '0 0 0 1px #3CCF9E' : 'none',
+boxBd: o.selected ? '#3CCF9E' : '#7A8291',
+boxBg: o.selected ? '#3CCF9E' : 'transparent',
+tick: o.selected ? '#0B1A14' : 'transparent',
+cmpLabel: 'Select ' + o.name + ' for comparison',
+openLabel: 'Open ' + o.name,
+simLabel: 'Simulate ' + o.name,
+track: o.share.length ? 'transparent' : '#20242C',
+dpsC: o.share.length ? '#ECEEF2' : '#9AA1AE'
+});
+return {
+teams: [
+team({ name: 'Raiden National', members: 'Raiden, Xiangling, Xingqiu, Bennett', m: [m('RS', 'Electro'), m('XL', 'Pyro'), m('XQ', 'Hydro'), m('BN', 'Pyro')], dps: '41,280', unit: 'team DPS', st: 'stale', status: 'Out of date — Bennett\'s artifact changed', share: [s(46, 'Electro'), s(32, 'Pyro'), s(19, 'Hydro'), s(3, 'Pyro')], shareLabel: 'DPS share: Raiden 46%, Xiangling 32%, Xingqiu 19%, Bennett 3%', tags: [g('Script v12', 'plain'), g('21.0 s rotation', 'plain')], selected: true, href: 'EN-Team.dc.html' }),
+team({ name: 'Ayaka Freeze', members: 'Ayaka, Kazuha, Diona, Zhongli', m: [m('KA', 'Cryo'), m('KK', 'Anemo'), m('DI', 'Cryo'), m('ZL', 'Geo')], dps: '38,900', unit: 'team DPS', st: 'fresh', status: 'Last run 2 h ago', share: [s(64, 'Cryo'), s(18, 'Anemo'), s(6, 'Cryo'), s(12, 'Geo')], shareLabel: 'DPS share: Ayaka 64%, Kazuha 18%, Diona 6%, Zhongli 12%', tags: [g('Script v7', 'plain'), g('Freeze', 'plain')], selected: false, href: '#' }),
+team({ name: 'Raiden Hypercarry', members: 'Raiden, Bennett, Kazuha, Zhongli', m: [m('RS', 'Electro'), m('BN', 'Pyro'), m('KK', 'Anemo'), m('ZL', 'Geo')], dps: '36,120', unit: 'team DPS', st: 'fresh', status: 'Last run yesterday', share: [s(71, 'Electro'), s(6, 'Pyro'), s(15, 'Anemo'), s(8, 'Geo')], shareLabel: 'DPS share: Raiden 71%, Bennett 6%, Kazuha 15%, Zhongli 8%', tags: [g('Uses Workshop content', 'ws'), g('Needs optimized-sim extension', 'ext')], selected: true, href: '#' }),
+team({ name: 'Nahida Hyperbloom', members: 'Nahida, Xingqiu, Fischl, Kazuha', m: [m('NA', 'Dendro'), m('XQ', 'Hydro'), m('FI', 'Electro'), m('KK', 'Anemo')], dps: '—', unit: 'no result', st: 'none', status: 'Not simulated yet', share: [], shareLabel: 'No DPS share yet: not simulated', tags: [g('Script v1 · draft', 'plain')], selected: false, href: '#' })
+]
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+.turbo/
+.vite/
+*.tsbuildinfo
+
+# Engine build output (produced by tools/wasm-build)
+apps/web/public/engine/
+*.wasm
+
+# Temporary design export folder
+out/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*

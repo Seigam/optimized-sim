@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>optimized-sim · Workshop · Target formula</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0}
+a{color:#9AA1AE;text-decoration:none}a:hover{color:#ECEEF2}
+button{font-family:inherit;cursor:pointer}
+input,textarea{font-family:inherit}
+</style>
+</helmet>
+<div style="min-height: 1180px; background: #111317; color: #ECEEF2; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-variant-numeric: tabular-nums; display: flex; flex-wrap: wrap">
+<nav aria-label="Main navigation" style="flex: 0 0 84px; background: #0C0E11; border-right: 1px solid #22262E; padding: 16px 8px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="margin-bottom: 14px"><path d="M12 2l8 10-8 10-8-10z" fill="none" stroke="#3CCF9E" stroke-width="2"></path><path d="M12 7l4 5-4 5-4-5z" fill="#3CCF9E"></path></svg>
+<a href="EN-Teams.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"></path><path d="M16 4.5a3.5 3.5 0 010 7M18 14.8c2 .8 3.2 2.6 3.5 5.2"></path></svg>Teams</a>
+<a href="EN-Characters.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4.2 4-6.5 8-6.5s7 2.3 8 6.5"></path></svg>Characters</a>
+<a href="EN-Artifacts.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M12 3c2 2.5 2 4.5 0 6-2-1.5-2-3.5 0-6zM21 12c-2.5 2-4.5 2-6 0 1.5-2 3.5-2 6 0zM12 21c-2-2.5-2-4.5 0-6 2 1.5 2 3.5 0 6zM3 12c2.5-2 4.5-2 6 0-1.5 2-3.5 2-6 0z"></path></svg>Artifacts</a>
+<a href="EN-Weapons.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 3.5L20.5 3.5 20.5 9.5 9 21 3 15z"></path><path d="M6 12l6 6"></path></svg>Weapons</a>
+<a href="EN-Workshop-Character.dc.html" aria-current="page" style="width: 68px; height: 60px; border-radius: 12px; background: #17342B; color: #3CCF9E; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 006 21h12a1.7 1.7 0 001.5-2.5L14 9V3"></path><path d="M7.5 15h9"></path></svg>Workshop</a>
+<a href="EN-Settings.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600; margin-top: auto"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Settings</a>
+</nav>
+<aside aria-label="Workshop contents" style="flex: 0 0 270px; background: #14161B; border-right: 1px solid #22262E; padding: 20px 14px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 20px; font-weight: 800">Workshop</span><button style="height: 36px; padding: 0 12px; border-radius: 10px; border: 0; background: #3CCF9E; color: #0B1A14; font-size: 13px; font-weight: 800">+ New</button></div>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #9AA1AE">Search<input type="search" placeholder="Name, tag" style="height: 38px; box-sizing: border-box; padding: 0 10px; border-radius: 10px; border: 1px solid #2C313B; background: #111317; color: #ECEEF2; font-size: 13px"></label>
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="5">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; color: #9AA1AE; font-size: 12px; font-weight: 600; padding: 0 4px"><span>{{g.t}}</span><span>{{g.n}}</span></div>
+<sc-for list="{{g.items}}" as="i" hint-placeholder-count="2">
+<a href="{{i.href}}" aria-current="{{i.cur}}" style="display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border-radius: 10px; background: {{i.bg}}; color: #ECEEF2"><span style="font-weight: 600; font-size: 13px">{{i.t}}</span><span style="font-size: 12px; color: {{i.sc}}">{{i.s}}</span></a>
+</sc-for>
+</div>
+</sc-for>
+</aside>
+<main style="flex: 999 1 520px; min-width: 0; padding: 20px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; align-content: flex-start">
+<header style="flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px">
+<div style="flex: 1 1 300px; min-width: 0">
+<div style="color: #9AA1AE; font-size: 13px">Workshop / Target formula · used by Raiden National optimize</div>
+<h1 style="margin: 2px 0 6px; font-size: 28px; font-weight: 800">Raiden Q + 2 N3C</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="height: 24px; padding: 0 9px; border-radius: 7px; background: #20242C; font-size: 12px; display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #A77BF3"></span>Raiden Shogun</span><span style="height: 24px; padding: 0 9px; border-radius: 7px; background: #17342B; color: #A9D9C7; font-size: 12px; font-weight: 600; display: inline-flex; align-items: center">uses 2 Workshop items</span></div>
+</div>
+<button style="height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid #2C313B; background: transparent; color: #ECEEF2; font-size: 14px; font-weight: 600">Duplicate</button>
+<button style="height: 44px; padding: 0 18px; border-radius: 12px; border: 0; background: #3CCF9E; color: #0B1A14; font-size: 14px; font-weight: 800">Save</button>
+</header>
+<div style="flex: 999 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<section aria-labelledby="h-terms" style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px"><h2 id="h-terms" style="margin: 0; font-size: 15px; font-weight: 800">Terms</h2><span style="color: #9AA1AE; font-size: 12px">Target = sum of the terms that are on · hit × multiplier</span></div>
+<sc-for list="{{terms}}" as="t" hint-placeholder-count="3">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<span role="switch" tabindex="0" aria-checked="{{t.on}}" aria-label="{{t.swl}}" style="flex: 0 0 34px; height: 20px; border-radius: 10px; background: {{t.track}}; display: flex; align-items: center; justify-content: {{t.align}}; padding: 0 2px; box-sizing: border-box"><span style="width: 16px; height: 16px; border-radius: 50%; background: #ECEEF2"></span></span>
+<button aria-label="{{t.hl}}" style="flex: 1 1 220px; min-width: 0; height: 48px; padding: 0 12px; border-radius: 10px; border: 1px solid #2C313B; background: #111317; color: {{t.fg}}; text-align: left; display: flex; align-items: center; gap: 10px">
+<span aria-hidden="true" style="flex: 0 0 8px; height: 8px; border-radius: 50%; background: {{t.ec}}"></span>
+<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="color: #9AA1AE; font-size: 12px; font-weight: 600">{{t.who}}</span><span style="font-size: 13px; font-weight: 600">{{t.hit}}</span></span>
+<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9AA1AE" stroke-width="3"><path d="M6 9l6 6 6-6"></path></svg>
+</button>
+<span aria-hidden="true" style="color: #9AA1AE; font-weight: 800">×</span>
+<input aria-label="{{t.ml}}" value="{{t.mul}}" style="flex: 0 0 60px; width: 60px; min-width: 0; height: 40px; box-sizing: border-box; padding: 0 10px; border-radius: 10px; border: 1px solid #2C313B; background: #111317; color: {{t.fg}}; font-size: 14px; font-weight: 800; text-align: right">
+<div role="radiogroup" aria-label="{{t.vl}}" style="flex: 0 0 auto; display: flex; padding: 3px; border-radius: 10px; background: #111317">
+<sc-for list="{{t.modes}}" as="m" hint-placeholder-count="3"><button role="radio" aria-checked="{{m.on}}" style="height: 36px; padding: 0 10px; border-radius: 8px; border: 0; background: {{m.bg}}; color: {{m.fg}}; font-size: 12px; font-weight: 600">{{m.t}}</button></sc-for>
+</div>
+<button aria-label="{{t.rl}}" style="flex: 0 0 40px; height: 40px; border-radius: 10px; border: 0; background: transparent; color: #9AA1AE; font-size: 18px">×</button>
+<sc-if value="{{t.hasNote}}" hint-placeholder-val="{{ true }}"><span style="flex: 1 1 100%; padding-left: 42px; box-sizing: border-box; color: #9AA1AE; font-size: 12px; line-height: 1.45">{{t.note}}</span></sc-if>
+</div>
+</sc-for>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<button style="height: 36px; padding: 0 12px; border-radius: 10px; border: 1px dashed #3A404B; background: transparent; color: #9AA1AE; font-size: 13px; font-weight: 600">+ Add hit</button>
+<span style="color: #9AA1AE; font-size: 12px">Any hit from the simulator's character data or a Workshop character</span>
+</div>
+</section>
+<section aria-labelledby="h-cond" style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px"><h2 id="h-cond" style="margin: 0; font-size: 15px; font-weight: 800">Conditions</h2><span style="color: #9AA1AE; font-size: 12px">Assumed active while the formula is evaluated</span></div>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{conds}}" as="c" hint-placeholder-count="4">
+<div style="display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 4px 0; border-top: 1px solid #2C313B; box-sizing: border-box">
+<span role="switch" tabindex="0" aria-checked="{{c.on}}" aria-label="{{c.t}}" style="flex: 0 0 34px; height: 20px; border-radius: 10px; background: {{c.track}}; display: flex; align-items: center; justify-content: {{c.align}}; padding: 0 2px; box-sizing: border-box"><span style="width: 16px; height: 16px; border-radius: 50%; background: #ECEEF2"></span></span>
+<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 13px; font-weight: 600">{{c.t}}<sc-if value="{{c.ws}}" hint-placeholder-val="{{ true }}"><span style="height: 20px; padding: 0 7px; border-radius: 6px; background: #17342B; color: #A9D9C7; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center">Workshop</span></sc-if></span><span style="color: #9AA1AE; font-size: 12px">{{c.d}}</span></span>
+<sc-if value="{{c.hasVal}}" hint-placeholder-val="{{ true }}"><label style="flex: 0 0 auto; display: flex; align-items: center; gap: 8px; color: #9AA1AE; font-size: 12px; font-weight: 600">Stacks<input value="{{c.val}}" style="width: 64px; height: 40px; box-sizing: border-box; padding: 0 10px; border-radius: 10px; border: 1px solid #2C313B; background: #111317; color: #ECEEF2; font-size: 14px; font-weight: 800; text-align: right"></label></sc-if>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; border-top: 1px solid #2C313B; padding-top: 12px">
+<div style="flex: 2 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="color: #9AA1AE; font-size: 12px; font-weight: 600">Enemy</span>
+<button aria-label="Enemy: Abyss 12-3 twins" style="height: 48px; padding: 0 12px; border-radius: 10px; border: 1px solid #2C313B; background: #111317; color: #ECEEF2; text-align: left; display: flex; align-items: center; gap: 10px">
+<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px"><span style="display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600">Abyss 12-3 twins<span style="height: 20px; padding: 0 7px; border-radius: 6px; background: #17342B; color: #A9D9C7; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center">Workshop</span></span><span style="color: #9AA1AE; font-size: 12px">Lv 100 · Electro RES 20% · 2 targets</span></span>
+<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9AA1AE" stroke-width="3"><path d="M6 9l6 6 6-6"></path></svg>
+</button>
+</div>
+<div style="flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span id="lbl-targets" style="color: #9AA1AE; font-size: 12px; font-weight: 600">Targets counted</span>
+<div role="radiogroup" aria-labelledby="lbl-targets" style="display: flex; padding: 3px; border-radius: 10px; background: #111317">
+<button role="radio" aria-checked="true" style="flex: 1; height: 42px; border-radius: 8px; border: 0; background: #20242C; color: #ECEEF2; font-size: 13px; font-weight: 600">1</button>
+<button role="radio" aria-checked="false" style="flex: 1; height: 42px; border-radius: 8px; border: 0; background: transparent; color: #9AA1AE; font-size: 13px; font-weight: 600">2</button>
+</div>
+<span style="color: #9AA1AE; font-size: 12px">Primary target only, like a single-target sheet</span>
+</div>
+</div>
+</section>
+<section aria-labelledby="h-formula" style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px"><h2 id="h-formula" style="margin: 0; font-size: 15px; font-weight: 800">Formula preview</h2><span style="display: inline-flex; align-items: center; gap: 6px; color: #3CCF9E; font-size: 13px; font-weight: 600"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #3CCF9E"></span>Valid · 2 of 3 terms on</span></div>
+<div style="background: #0C0E11; border-radius: 10px; padding: 12px 14px; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; line-height: 20px; overflow-x: auto">
+<sc-for list="{{formula}}" as="l" hint-placeholder-count="8"><div style="white-space: pre"><sc-for list="{{l.toks}}" as="k" hint-placeholder-count="4"><span style="color: {{k.c}}">{{k.s}}</span></sc-for></div></sc-for>
+</div>
+<span style="color: #9AA1AE; font-size: 12px">Read-only · written from the terms and conditions above</span>
+</section>
+</div>
+<aside style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<section aria-labelledby="h-value" style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<h2 id="h-value" style="margin: 0; font-size: 15px; font-weight: 800">Current build</h2>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 32px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.15">96,100</span><span style="color: #9AA1AE; font-size: 12px">Raiden Shogun · Emblem 4 · sample data</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{vals}}" as="v" hint-placeholder-count="3"><span style="height: 26px; padding: 0 9px; border-radius: 7px; background: {{v.bg}}; color: #ECEEF2; font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px"><span style="color: {{v.lc}}">{{v.k}}</span>{{v.v}}</span></sc-for>
+</div>
+<div style="color: #9AA1AE; font-size: 12px">CR 68.4% · CD 142.1% · ER 268%</div>
+<div style="border-top: 1px solid #2C313B; padding-top: 12px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px"><h3 style="margin: 0; font-size: 13px; font-weight: 800">Top 3 by this target</h3><a href="EN-Optimize.dc.html" style="color: #3CCF9E; font-size: 12px; font-weight: 600">Open Optimize</a></div>
+<sc-for list="{{top}}" as="b" hint-placeholder-count="3">
+<div style="display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 10px; background: #20242C">
+<span style="flex: 0 0 14px; font-weight: 800; color: {{b.rc}}">{{b.r}}</span>
+<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600"><span aria-hidden="true" style="flex: 0 0 8px; height: 8px; border-radius: 50%; background: {{b.sc}}"></span>{{b.set}}</span><span style="color: #9AA1AE; font-size: 12px">{{b.mains}}</span></span>
+<span style="flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; gap: 2px"><strong style="font-size: 14px">{{b.v}}</strong><span style="color: #3CCF9E; font-size: 12px; font-weight: 800">{{b.d}}</span></span>
+</div>
+</sc-for>
+<div style="color: #9AA1AE; font-size: 12px; line-height: 1.45">From 18,412 combinations in 0.8 s · your current build ranks 7th</div>
+</div>
+</section>
+<section aria-labelledby="h-engine" style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<h2 id="h-engine" style="margin: 0; font-size: 15px; font-weight: 800">Engine support</h2>
+<div style="display: flex; gap: 10px"><span aria-hidden="true" style="flex: 0 0 10px; height: 10px; margin-top: 5px; border-radius: 50%; background: #3CCF9E"></span><span style="color: #C4C9D2; font-size: 13px; line-height: 1.45"><strong style="color: #ECEEF2">Optimize by target:</strong> ready. Workshop buffs and enemies are read directly.</span></div>
+<div style="display: flex; gap: 10px"><span aria-hidden="true" style="flex: 0 0 10px; height: 10px; margin-top: 5px; border-radius: 50%; background: #3CCF9E"></span><span style="color: #C4C9D2; font-size: 13px; line-height: 1.45"><strong style="color: #ECEEF2">Simulation:</strong> not needed — formulas are evaluated directly.</span></div>
+<div style="padding: 10px 12px; border-radius: 10px; background: #20242C; color: #C4C9D2; font-size: 13px; line-height: 1.5; display: flex; flex-direction: column; gap: 6px">
+<span>Formula targets ignore rotation and energy. The top build here (ATK% sands) drops to 3rd in simulation because ER falls to 214%. Recommended: <strong style="color: #ECEEF2">Prefilter by target + verify by simulation</strong>.</span>
+<a href="EN-Optimize.dc.html" style="color: #3CCF9E; font-size: 12px; font-weight: 600">Set it up in Optimize</a>
+</div>
+</section>
+<section style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 8px">
+<label for="note" style="font-size: 15px; font-weight: 800">Note</label>
+<textarea id="note" rows="3" style="box-sizing: border-box; padding: 10px; border-radius: 10px; border: 1px solid #2C313B; background: #111317; color: #ECEEF2; font-size: 13px; line-height: 1.45; resize: vertical">Two N3C combos fit in the standard burst window. Check small gaps with a simulation before trusting them.</textarea>
+</section>
+</aside>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1180}}'>
+class Component extends DCLogic {
+renderVals() {
+const it = (t, s, sel, href, warn) => ({ t, s, href, cur: sel ? 'page' : 'false', bg: sel ? '#17342B' : 'transparent', sc: warn ? '#F2B84B' : sel ? '#A9D9C7' : '#9AA1AE' });
+const sw = (on) => ({ on: on ? 'true' : 'false', track: on ? '#3CCF9E' : '#3A404B', align: on ? 'flex-end' : 'flex-start' });
+const modes = (sel) => ['Average', 'On crit', 'No crit'].map((t, i) => ({ t, on: i === sel ? 'true' : 'false', bg: i === sel ? '#20242C' : 'transparent', fg: i === sel ? '#ECEEF2' : '#9AA1AE' }));
+const term = (on, who, ec, hit, mul, sel, note) => Object.assign(sw(on), {
+who, ec, hit, mul,
+fg: on ? '#ECEEF2' : '#9AA1AE',
+modes: modes(sel),
+swl: 'Count ' + who + ' · ' + hit,
+hl: 'Hit: ' + who + ' · ' + hit,
+ml: 'Multiplier for ' + hit,
+vl: 'Value mode for ' + hit,
+rl: 'Remove ' + hit,
+hasNote: !!note,
+note: note || ''
+});
+const cond = (t, d, on, ws, val) => Object.assign(sw(on), { t, d, ws: !!ws, hasVal: !!val, val: val || '' });
+const C = { kw: '#7FB2FF', fn: '#3CCF9E', num: '#F2B84B', cm: '#7D8593', def: '#D5D9E0', ref: '#A77BF3', ws: '#A9D9C7' };
+const line = (parts) => ({ toks: parts.map((p) => ({ s: p[0], c: C[p[1]] })) });
+return {
+groups: [
+{ t: 'Characters', n: '2', items: [it('Beta character A', 'draft · beta', 0, 'EN-Workshop-Character.dc.html', 1), it('Raiden · custom C7', 'test · in 1 team', 0, 'EN-Workshop-Character.dc.html')] },
+{ t: 'Buffs', n: '2', items: [it('Test · enemy DEF −30%', 'enemy debuff · off', 0, 'EN-Workshop-Buff.dc.html'), it('Beta · new set 4-piece', 'character buff · beta', 0, 'EN-Workshop-Buff.dc.html', 1)] },
+{ t: 'Team buffs', n: '1', items: [it('Beta · Electro resonance ×2', 'active in 2 teams', 0, 'EN-Workshop-Buff.dc.html')] },
+{ t: 'Enemies', n: '2', items: [it('Abyss 12-3 twins', '2 targets · in 1 team', 0, 'EN-Workshop-Enemy.dc.html'), it('Single target', 'infinite HP · default', 0, 'EN-Workshop-Enemy.dc.html')] },
+{ t: 'Target formulas', n: '1', items: [it('Raiden Q + 2 N3C', 'optimize target', 1, 'EN-Workshop-Target.dc.html')] }
+],
+terms: [
+term(1, 'Raiden Shogun', '#A77BF3', 'Musou Isshin · initial slash', '1', 0),
+term(1, 'Raiden Shogun', '#A77BF3', 'Musou Isshin · N3C combo', '2', 0),
+term(0, 'Xiangling', '#FF6B4A', 'Pyronado per spin', '12', 0, 'Off · Raiden\'s build only changes this hit if she carries a team set such as Noblesse Oblige.')
+],
+conds: [
+cond('Bennett burst ATK bonus', 'Fantastic Voyage · +1,030 ATK from Bennett\'s current build', 1),
+cond('Emblem 4-piece', 'Burst DMG +25% of ER, up to +75% · worked out per build', 1),
+cond('Beta · Electro resonance ×2', 'Team buff · ATK +25%, Electro DMG +15%', 1, 1),
+cond('Raiden burst resolve stacks', 'Musou Isshin gains damage per stack · 60 is the cap', 1, 0, '60')
+],
+formula: [
+line([['target', 'kw'], [' raiden_q_2n3c', 'def']]),
+line([['  = ', 'def'], ['avg', 'fn'], ['(', 'def'], ['raiden.burst.initial', 'ref'], [')', 'def']]),
+line([['  + ', 'def'], ['2', 'num'], [' × ', 'def'], ['avg', 'fn'], ['(', 'def'], ['raiden.burst.n3c', 'ref'], [')', 'def']]),
+line([['  # off: 12 × avg(xiangling.burst.spin)', 'cm']]),
+line([['when', 'kw'], [' bennett.burst, emblem.4pc,', 'def']]),
+line([['     ', 'def'], ['ws.beta_electro_res2', 'ws'], [',', 'def']]),
+line([['     raiden.resolve = ', 'def'], ['60', 'num']]),
+line([['vs', 'kw'], ['   ', 'def'], ['ws.abyss_12_3_twins', 'ws'], [', targets = ', 'def'], ['1', 'num']])
+],
+vals: [
+{ k: 'Average', v: '96,100', bg: '#17342B', lc: '#A9D9C7' },
+{ k: 'On crit', v: '117,980', bg: '#20242C', lc: '#9AA1AE' },
+{ k: 'No crit', v: '48,730', bg: '#20242C', lc: '#9AA1AE' }
+],
+top: [
+{ r: '1', rc: '#3CCF9E', set: 'Emblem 4', sc: '#E26D5C', mains: 'ATK% / Electro / Crit DMG', v: '104,300', d: '+8.5%' },
+{ r: '2', rc: '#ECEEF2', set: 'Emblem 2 + Gladiator 2', sc: '#B9BEC8', mains: 'ER / Electro / Crit Rate', v: '99,120', d: '+3.1%' },
+{ r: '3', rc: '#ECEEF2', set: 'Emblem 4', sc: '#E26D5C', mains: 'ATK% / Electro / Crit Rate', v: '98,900', d: '+2.9%' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

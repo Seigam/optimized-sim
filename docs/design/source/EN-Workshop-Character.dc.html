@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>optimized-sim · Workshop · Character</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap">
+<style>
+body{margin:0}
+a{color:#9AA1AE;text-decoration:none}a:hover{color:#ECEEF2}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+.mt{width:100%;min-width:560px;border-collapse:separate;border-spacing:0;overflow:clip;font-size:13px}
+.mt th,.mt td{padding:9px 10px;border-bottom:1px solid #2C313B;text-align:left}
+.mt thead th{color:#9AA1AE;font-weight:600;font-size:12px}
+.mt tbody th{font-weight:600}
+</style>
+</helmet>
+<div style="min-height: 1080px; background: #111317; color: #ECEEF2; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-variant-numeric: tabular-nums; display: flex; flex-wrap: wrap">
+<nav aria-label="Main navigation" style="flex: 0 0 84px; background: #0C0E11; border-right: 1px solid #22262E; padding: 16px 8px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="margin-bottom: 14px"><path d="M12 2l8 10-8 10-8-10z" fill="none" stroke="#3CCF9E" stroke-width="2"></path><path d="M12 7l4 5-4 5-4-5z" fill="#3CCF9E"></path></svg>
+<a href="EN-Teams.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"></path><path d="M16 4.5a3.5 3.5 0 010 7M18 14.8c2 .8 3.2 2.6 3.5 5.2"></path></svg>Teams</a>
+<a href="EN-Characters.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4.2 4-6.5 8-6.5s7 2.3 8 6.5"></path></svg>Characters</a>
+<a href="EN-Artifacts.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M12 3c2 2.5 2 4.5 0 6-2-1.5-2-3.5 0-6zM21 12c-2.5 2-4.5 2-6 0 1.5-2 3.5-2 6 0zM12 21c-2-2.5-2-4.5 0-6 2 1.5 2 3.5 0 6zM3 12c2.5-2 4.5-2 6 0-1.5 2-3.5 2-6 0z"></path></svg>Artifacts</a>
+<a href="EN-Weapons.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 3.5L20.5 3.5 20.5 9.5 9 21 3 15z"></path><path d="M6 12l6 6"></path></svg>Weapons</a>
+<a href="EN-Workshop-Character.dc.html" style="width: 68px; height: 60px; border-radius: 12px; background: #17342B; color: #3CCF9E; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 006 21h12a1.7 1.7 0 001.5-2.5L14 9V3"></path><path d="M7.5 15h9"></path></svg>Workshop</a>
+<a href="EN-Settings.dc.html" style="width: 68px; height: 60px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 10.5px; font-weight: 600; margin-top: auto"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Settings</a>
+</nav>
+<aside aria-label="Workshop contents" style="flex: 0 0 270px; background: #14161B; border-right: 1px solid #22262E; padding: 20px 14px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 20px; font-weight: 800">Workshop</span><button style="height: 36px; padding: 0 12px; border-radius: 10px; border: 0; background: #3CCF9E; color: #0B1A14; font-size: 13px; font-weight: 800">+ New</button></div>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #9AA1AE">Search<input type="search" placeholder="Name, tag" style="height: 38px; box-sizing: border-box; padding: 0 10px; border-radius: 10px; border: 1px solid #2C313B; background: #111317; color: #ECEEF2; font-size: 13px"></label>
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="5">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; color: #9AA1AE; font-size: 12px; font-weight: 600; padding: 0 4px"><span>{{g.t}}</span><span>{{g.n}}</span></div>
+<sc-for list="{{g.items}}" as="i" hint-placeholder-count="2">
+<a href="{{i.href}}" style="display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border-radius: 10px; background: {{i.bg}}; color: #ECEEF2"><span style="font-weight: 600; font-size: 13px">{{i.t}}</span><span style="font-size: 12px; color: {{i.sc}}">{{i.s}}</span></a>
+</sc-for>
+</div>
+</sc-for>
+</aside>
+<main style="flex: 999 1 520px; min-width: 0; padding: 20px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; align-content: flex-start">
+<header style="flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px">
+<div style="flex: 1 1 300px; min-width: 0">
+<div style="color: #9AA1AE; font-size: 13px">Workshop / Custom character · version 3 · saved 2 min ago</div>
+<h1 style="margin: 2px 0 6px; font-size: 28px; font-weight: 800">Beta character A</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="height: 24px; padding: 0 9px; border-radius: 7px; background: #20242C; font-size: 12px; display: inline-flex; align-items: center">Source: 6.x beta notes</span><span style="height: 24px; padding: 0 9px; border-radius: 7px; background: #3A2E14; color: #F2B84B; font-size: 12px; font-weight: 600; display: inline-flex; align-items: center">unverified</span></div>
+</div>
+<button style="height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid #2C313B; background: transparent; color: #ECEEF2; font-size: 14px; font-weight: 600">Duplicate</button>
+<button style="height: 44px; padding: 0 18px; border-radius: 12px; border: 0; background: #3CCF9E; color: #0B1A14; font-size: 14px; font-weight: 800">Try in team</button>
+</header>
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<section style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 800">Basics</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px">
+<sc-for list="{{basics}}" as="b" hint-placeholder-count="8">
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #9AA1AE">{{b.k}}<input value="{{b.v}}" style="height: 40px; box-sizing: border-box; padding: 0 10px; border-radius: 10px; border: 1px solid #2C313B; background: #111317; color: #ECEEF2; font-size: 14px; font-weight: 600"></label>
+</sc-for>
+</div>
+<div style="color: #9AA1AE; font-size: 12px">Started from the Nahida template; changed fields: element, stats, multipliers.</div>
+</section>
+<section style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px"><h2 style="margin: 0; font-size: 15px; font-weight: 800">Talent multipliers</h2>
+<div role="tablist" aria-label="Talent" style="display: flex; padding: 3px; border-radius: 10px; background: #111317"><button role="tab" aria-selected="false" style="height: 32px; padding: 0 12px; border-radius: 8px; border: 0; background: transparent; color: #9AA1AE; font-size: 13px; font-weight: 600">Normal</button><button role="tab" aria-selected="true" style="height: 32px; padding: 0 12px; border-radius: 8px; border: 0; background: #20242C; color: #ECEEF2; font-size: 13px; font-weight: 600">Skill</button><button role="tab" aria-selected="false" style="height: 32px; padding: 0 12px; border-radius: 8px; border: 0; background: transparent; color: #9AA1AE; font-size: 13px; font-weight: 600">Burst</button></div></div>
+<div style="overflow-x: auto">
+<table class="mt">
+<thead><tr><th scope="col" style="width: 30%">Hit</th><th scope="col" style="width: 14%">Scaling</th><th scope="col" style="width: 14%; text-align: right">Lv 9</th><th scope="col" style="width: 14%; text-align: right">Lv 10</th><th scope="col" style="width: 14%; text-align: right">Lv 13</th><th scope="col" style="width: 14%">ICD</th></tr></thead>
+<tbody>
+<tr><th scope="row">Hold damage</th><td>ATK</td><td style="text-align: right">285.1%</td><td style="text-align: right">302.6%</td><td style="text-align: right">356.8%</td><td>standard</td></tr>
+<tr><th scope="row">Mark trigger damage</th><td>ATK + EM</td><td style="text-align: right">172.8% + 345.6%</td><td style="text-align: right">183.6% + 367.2%</td><td style="text-align: right">216.0% + 432.0%</td><td>2.5 s</td></tr>
+<tr><th scope="row">Mark duration</th><td>—</td><td style="text-align: right">25 s</td><td style="text-align: right">25 s</td><td style="text-align: right">25 s</td><td>—</td></tr>
+<tr><th scope="row">Cooldown</th><td>—</td><td style="text-align: right">5 s</td><td style="text-align: right">5 s</td><td style="text-align: right">5 s</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+<button style="align-self: flex-start; height: 36px; padding: 0 12px; border-radius: 10px; border: 1px dashed #3A404B; background: transparent; color: #9AA1AE; font-size: 13px; font-weight: 600">+ add row</button>
+</section>
+<section style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0 0 4px; font-size: 15px; font-weight: 800">Passives and constellations</h2>
+<sc-for list="{{passives}}" as="p" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 10px; background: #20242C">
+<span style="flex: 0 0 34px; font-weight: 800; color: #3CCF9E">{{p.k}}</span>
+<span style="flex: 1; min-width: 0; font-size: 13px; line-height: 1.4">{{p.t}}</span>
+<span style="flex: 0 0 auto; height: 24px; padding: 0 9px; border-radius: 7px; background: {{p.bg}}; color: {{p.c}}; font-size: 12px; font-weight: 600; display: inline-flex; align-items: center">{{p.s}}</span>
+</div>
+</sc-for>
+</section>
+</div>
+<aside aria-label="Engine support" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<section style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 800">Engine support</h2>
+<div style="display: flex; gap: 10px"><span aria-hidden="true" style="flex: 0 0 10px; height: 10px; margin-top: 5px; border-radius: 50%; background: #3CCF9E"></span><span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13px">Optimize by target</strong><span style="color: #9AA1AE; font-size: 12px; line-height: 1.45">Ready. The formula engine uses multipliers and buffs directly.</span></span></div>
+<div style="display: flex; gap: 10px"><span aria-hidden="true" style="flex: 0 0 10px; height: 10px; margin-top: 5px; border-radius: 50%; background: #F2B84B"></span><span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13px">Simulation</strong><span style="color: #9AA1AE; font-size: 12px; line-height: 1.45">Runs on optimized-sim's generic character module. Action durations and particles come from the values you enter; not as exact as real characters.</span></span></div>
+</section>
+<section style="background: #181B21; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 800">For simulation</h2>
+<sc-for list="{{frames}}" as="f" hint-placeholder-count="5">
+<label style="display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 13px; color: #C4C9D2">{{f.k}}<input value="{{f.v}}" style="width: 96px; height: 36px; box-sizing: border-box; padding: 0 10px; border-radius: 8px; border: 1px solid #2C313B; background: #111317; color: #ECEEF2; font-size: 13px; font-weight: 600; text-align: right"></label>
+</sc-for>
+<div style="color: #9AA1AE; font-size: 12px; line-height: 1.45">Blank durations are taken from the Nahida template.</div>
+</section>
+</aside>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+const it = (t, s, sel, href, warn) => ({ t, s, bg: sel ? '#17342B' : 'transparent', sc: warn ? '#F2B84B' : '#9AA1AE', href: href || '#' });
+return {
+groups: [
+{ t: 'Characters', n: '2', items: [it('Beta character A', 'draft · beta', 1, '#', 1), it('Raiden · custom C7', 'test · in 1 team')] },
+{ t: 'Buffs', n: '2', items: [it('Test · enemy DEF −30%', 'enemy debuff · off'), it('Beta · new set 4-piece', 'character buff · beta', 0, '#', 1)] },
+{ t: 'Team buffs', n: '1', items: [it('Beta · Electro resonance ×2', 'active in 2 teams', 0, 'EN-Workshop-Buff.dc.html')] },
+{ t: 'Enemies', n: '2', items: [it('Abyss 12-3 twins', '2 targets · in 1 team', 0, 'EN-Workshop-Enemy.dc.html'), it('Single target', 'infinite HP · default')] },
+{ t: 'Target formulas', n: '1', items: [it('Raiden Q + 2 N3C', 'optimize target', 0, 'EN-Workshop-Target.dc.html')] }
+],
+basics: [['Element', 'Hydro'], ['Weapon', 'Catalyst'], ['Rarity', '5★'], ['Template', 'Nahida'], ['HP (Lv 90)', '14,695'], ['ATK (Lv 90)', '299'], ['DEF (Lv 90)', '576'], ['Ascension stat', 'Crit DMG 38.4%']].map((b) => ({ k: b[0], v: b[1] })),
+passives: [
+{ k: 'A1', t: 'After Skill, team Hydro DMG +20% for 10 s', s: 'buff defined', bg: '#17342B', c: '#3CCF9E' },
+{ k: 'A4', t: 'For every 100 EM, mark damage +8%, up to +64%', s: 'buff defined', bg: '#17342B', c: '#3CCF9E' },
+{ k: 'C1', t: 'Mark duration +5 s', s: 'baked into multiplier', bg: '#20242C', c: '#C4C9D2' },
+{ k: 'C2', t: 'Marked enemies\' Hydro RES −15%', s: 'undefined', bg: '#3A2E14', c: '#F2B84B' },
+{ k: 'C6', t: 'During Burst, each mark trigger grants 1 energy', s: 'undefined', bg: '#3A2E14', c: '#F2B84B' }
+],
+frames: [['Normal chain (4 hits)', '2.10 s'], ['Skill · hold', '0.95 s'], ['Burst', '1.80 s'], ['Skill particles', '3'], ['Burst energy', '70']].map((f) => ({ k: f[0], v: f[1] }))
+};
+}
+}
+</script>
+</body>
+</html>
