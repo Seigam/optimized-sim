@@ -1,0 +1,40 @@
+osimcustom1 char lvl=90/90 cons=0 talent=9,9,9;
+osimcustom1 add weapon="mistsplitterreforged" refine=1 lvl=90/90;
+osimcustom1 add set="thunderingfury" count=4;
+osimcustom1 add stats hp=4780 atk=311 atk%=0.466 electro%=0.466 cr=0.311;
+osimcustom1 add stats atk%=0.2 cr=0.3 cd=0.8 er=0.2 em=40;
+
+xingqiu char lvl=90/90 cons=6 talent=9,9,10;
+xingqiu add weapon="sacrificialsword" refine=5 lvl=90/90;
+xingqiu add set="emblemofseveredfate" count=4;
+xingqiu add stats hp=4780 atk=311 atk%=0.466 hydro%=0.466 cr=0.311;
+xingqiu add stats atk%=0.2 cr=0.3 cd=0.8 er=0.2;
+
+fischl char lvl=90/90 cons=6 talent=9,9,9;
+fischl add weapon="thestringless" refine=3 lvl=90/90;
+fischl add set="goldentroupe" count=4;
+fischl add stats hp=4780 atk=311 atk%=0.466 electro%=0.466 cr=0.311;
+fischl add stats atk%=0.2 cr=0.3 cd=0.8 er=0.1;
+
+bennett char lvl=90/90 cons=6 talent=6,9,9;
+bennett add weapon="favoniussword" refine=3 lvl=90/90;
+bennett add set="noblesseoblige" count=4;
+bennett add stats hp=4780 atk=311 er=0.518 pyro%=0.466 cr=0.311;
+bennett add stats er=0.3 cr=0.2 cd=0.4;
+
+target lvl=100 resist=0.1 pos=0,2.4 radius=1;
+energy every interval=480,720 amount=1;
+options iteration=50 duration=60 swap_delay=12;
+
+osim_buff("beta-electro-resonance");
+osim_buff("beta-electro-shred");
+
+active osimcustom1;
+while 1 {
+  osimcustom1 skill;
+  fischl skill;
+  xingqiu skill, burst;
+  bennett skill, burst;
+  osimcustom1 burst, attack:3, charge, skill, attack:4;
+  osimcustom1 attack:3, charge;
+}

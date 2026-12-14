@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "buffs": [
+    {
+      "id": "beta-electro-resonance",
+      "name": "Beta · Electro resonance ×2",
+      "kind": "buff",
+      "version": 3,
+      "createdAt": 1765400000000,
+      "updatedAt": 1765400000000,
+      "source": "6.x beta notes",
+      "verified": false,
+      "notes": "",
+      "status": "active",
+      "scope": "team",
+      "appliesTo": { "element": "electro" },
+      "effects": [
+        { "stat": "atk_", "value": 25 },
+        { "stat": "electro_dmg_", "value": 15 },
+        { "stat": "enerRech_", "value": 10, "window": { "fromS": 0, "toS": 4 } }
+      ],
+      "timing": {
+        "kind": "triggered",
+        "trigger": { "event": "burst", "by": { "element": "electro" } },
+        "durationS": 12,
+        "cooldownS": 20,
+        "maxStacks": 1,
+        "refresh": "reset"
+      }
+    },
+    {
+      "id": "beta-hero-a4",
+      "name": "Beta Hero A4",
+      "kind": "buff",
+      "scope": "character",
+      "appliesTo": { "character": "beta-hero" },
+      "effects": [{ "stat": "skill_dmg_", "value": 30 }, { "stat": "critRate_", "value": 10 }],
+      "timing": { "kind": "permanent" }
+    }
+  ],
+  "debuffs": [
+    {
+      "id": "beta-electro-shred",
+      "name": "Beta · Electro RES shred",
+      "scope": "enemy",
+      "appliesTo": "all",
+      "effects": [{ "stat": "electro_res_shred_", "value": 20 }, { "stat": "def_shred_", "value": 10 }],
+      "timing": {
+        "kind": "triggered",
+        "trigger": { "event": "skill", "by": { "character": "beta-hero" } },
+        "durationS": 10,
+        "cooldownS": 0,
+        "maxStacks": 1,
+        "refresh": "reset"
+      }
+    }
+  ],
+  "characters": [
+    {
+      "slot": 1,
+      "id": "beta-hero",
+      "name": "Beta Hero",
+      "kind": "character",
+      "version": 1,
+      "base": { "element": "electro", "weapon": "sword", "rarity": 5, "template": "Keqing" },
+      "stats": { "hp": 13103, "atk": 323, "def": 799, "ascensionStat": { "key": "critDMG_", "value": 38.4 } },
+      "talents": {
+        "normal": [
+          { "name": "1-Hit DMG", "step": 1, "scaling": [{ "stat": "atk", "values": [0.41, 0.44, 0.48, 0.52, 0.55, 0.59, 0.64, 0.69, 0.74, 0.8, 0.86, 0.92, 0.98, 1.04, 1.1] }], "element": "physical", "icd": "normal" },
+          { "name": "2-Hit DMG", "step": 2, "scaling": [{ "stat": "atk", "values": [0.41, 0.44, 0.48, 0.52, 0.55, 0.59, 0.64, 0.69, 0.74, 0.8, 0.86, 0.92, 0.98, 1.04, 1.1] }], "element": "physical", "icd": "normal" },
+          { "name": "3-Hit DMG", "scaling": [{ "stat": "atk", "values": [0.27, 0.29, 0.32, 0.35, 0.37, 0.4, 0.43, 0.46, 0.5, 0.54, 0.58, 0.62, 0.66, 0.7, 0.74] }], "element": "physical", "icd": "normal", "step": 3 },
+          { "name": "3-Hit DMG", "scaling": [{ "stat": "atk", "values": [0.3, 0.32, 0.35, 0.38, 0.41, 0.44, 0.48, 0.51, 0.55, 0.59, 0.64, 0.68, 0.73, 0.78, 0.82] }], "element": "physical", "icd": "normal", "step": 3 },
+          { "name": "4-Hit DMG", "scaling": [{ "stat": "atk", "values": [0.8, 0.86, 0.93, 1.02, 1.08, 1.16, 1.26, 1.36, 1.46, 1.57, 1.7, 1.83, 1.97, 2.1, 2.24] }], "element": "physical", "icd": "normal", "step": 4 }
+        ],
+        "charged": [
+          { "name": "Charged Attack DMG", "scaling": [{ "stat": "atk", "values": [0.77, 0.83, 0.9, 0.99, 1.05, 1.12, 1.22, 1.32, 1.42, 1.53, 1.65, 1.78, 1.91, 2.04, 2.17] }], "element": "physical", "icd": "charged" }
+        ],
+        "plunge": [
+          { "name": "Plunge DMG", "scaling": [{ "stat": "atk", "values": [0.64, 0.69, 0.74, 0.82, 0.87, 0.93, 1.01, 1.09, 1.17, 1.26, 1.35, 1.45, 1.55, 1.65, 1.75] }] },
+          { "name": "Low Plunge DMG", "scaling": [{ "stat": "atk", "values": [1.28, 1.38, 1.49, 1.64, 1.74, 1.86, 2.03, 2.19, 2.36, 2.53, 2.71, 2.89, 3.07, 3.25, 3.43] }] },
+          { "name": "High Plunge DMG", "scaling": [{ "stat": "atk", "values": [1.6, 1.73, 1.86, 2.05, 2.18, 2.32, 2.53, 2.74, 2.94, 3.16, 3.38, 3.61, 3.83, 4.06, 4.28] }] }
+        ],
+        "skill": [
+          { "name": "Lightning Mark DMG", "scaling": [{ "stat": "atk", "values": [1.4, 1.5, 1.6, 1.75, 1.85, 1.96, 2.1, 2.24, 2.38, 2.52, 2.66, 2.8, 2.98, 3.15, 3.33] }], "element": "electro", "icd": "skill" },
+          { "name": "Slash DMG", "scaling": [{ "stat": "atk", "values": [1.68, 1.81, 1.93, 2.1, 2.23, 2.35, 2.52, 2.69, 2.86, 3.02, 3.19, 3.36, 3.57, 3.78, 3.99] }, { "stat": "em", "values": [0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5] }], "element": "electro", "icd": "skill", "hitFrame": 40 }
+        ],
+        "burst": [
+          { "name": "Skill DMG", "scaling": [{ "stat": "atk", "values": [0.88, 0.95, 1.02, 1.1, 1.17, 1.25, 1.36, 1.47, 1.58, 1.7, 1.82, 1.94, 2.06, 2.18, 2.3] }], "element": "electro", "icd": "burst", "durability": 50 },
+          { "name": "Consecutive Slash DMG", "scaling": [{ "stat": "atk", "values": [0.24, 0.26, 0.28, 0.3, 0.32, 0.34, 0.37, 0.4, 0.43, 0.47, 0.5, 0.53, 0.56, 0.6, 0.63] }], "element": "electro", "icd": "burst", "count": 8, "intervalFrames": 8 },
+          { "name": "Last Attack DMG", "scaling": [{ "stat": "atk", "values": [1.89, 2.03, 2.17, 2.36, 2.5, 2.64, 2.83, 3.02, 3.21, 3.4, 3.6, 3.78, 4.01, 4.25, 4.48] }], "element": "electro", "icd": "burst" }
+        ]
+      },
+      "passives": [
+        { "key": "A4", "text": "Skill DMG +30%, CRIT Rate +10%.", "buffId": "beta-hero-a4" }
+      ],
+      "simulation": {
+        "frames": { "skill": 36 },
+        "particles": { "skill": 2.5, "element": "electro" },
+        "burstCost": 40,
+        "skillCooldownS": 7.5,
+        "burstCooldownS": 12
+      }
+    }
+  ]
+}

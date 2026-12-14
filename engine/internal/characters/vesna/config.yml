@@ -1,0 +1,213 @@
+use: pipeline
+kind: character
+name: vesna
+
+talents:
+  - attack:
+      - attack(1-Hit DMG)
+      - attack(2-Hit DMG)
+      - - attack(3-Hit DMG) # {}×2
+        - attack(3-Hit DMG) # {}×2
+      - attack(4-Hit DMG)
+      - attack(5-Hit DMG)
+      - attack(6-Hit DMG)
+  - charge: attack(Charged Attack DMG)
+  - collision: attack(Plunge DMG)
+  - lowPlunge: attack(Low/High Plunge DMG)
+  - highPlunge: attack(Low/High Plunge DMG|1)
+
+  - skill: skill(Skill DMG)
+  - windborne1: skill(Windborne Sword Lv. 1 DMG)
+  - windborne2: skill(Windborne Sword Lv. 2 DMG)
+  - windborne2Blade: skill(Windborne Sword Lv. 2 Spirit Blade DMG)
+  - windborne2BladeSSw: skill(Windborne Sword Lv. 2 Spirit Blade Stellar Swirl DMG)
+  - windborne3Blade: skill(Windborne Sword Lv. 3 Spirit Blade DMG) # {} ×4
+  - windborne3BladeSSw: skill(Windborne Sword Lv. 3 Spirit Blade Stellar Swirl DMG) # {} ×4
+  - windborne3Final: skill(Windborne Sword Lv. 3 Spirit Blade Final Hit DMG)
+  - windborne3FinalSSw: skill(Windborne Sword Lv. 3 Spirit Blade Final Hit Stellar Swirl DMG)
+  - pinion: skill(Wind Pinion DMG)
+
+  - burst: burst(Spirit Blade DMG)
+  - burstSSw: burst(Spirit Blade Stellar Swirl DMG)
+
+docs:
+  issues:
+    - >-
+      No frame count exists yet: every frame, hitmark, hitlag and hitbox is an estimate modelled on other
+      5* sword users (Odette, Kazuha, Alhaitham, Chiori). zz_vesna.dm.go was written by hand from Genshin
+      Optimizer's skillParam data in the pipeline's format; the pipeline has not been run for Vesna.
+    - >-
+      Energy is an estimate: the initial skill hit generates 3 Anemo particles, and every Windborne Sword that
+      hits generates 1 particle (at most once every 2s).
+    - >-
+      Wind pinions: one per Normal/Charged/Plunging Attack hit instance while Armed for Action (not one per
+      enemy hit), each regenerating 1/6 Sword Essence (6 pinions = 1 Essence, from community testing). Pinions
+      use their own Anemo skill ICD tag (standard 3 hits / 2.5s).
+    - >-
+      Sword Essence (max 3) is also gained outside Armed for Action (burst), and is only cleared when the mode
+      ends. Armed for Action is not ended by swapping out.
+    - >-
+      A1 Disciplinary Action stacks are gained when Windborne Sword or the burst is cast, so that cast's Spirit
+      Blades already count the new stack. At 6 stacks a new stack replaces the oldest.
+    - >-
+      Windborne Sword has no cooldown of its own (only Sword Essence limits it). The unexplained skill
+      parameter "5" from the datamine is not used.
+    - >-
+      C6 Windborne Sword: Transpose takes over the next attack or skill press within 5s of a Lv. 3 Windborne
+      Sword (also while Armed with Sword Essence left). Its hits have no talent type (AttackTagNone).
+    - Interruption resistance while Armed for Action and the Coursing passive are not modelled.
+  fields:
+    .vesna.armed: 1 while Vesna is in Armed for Action mode, 0 otherwise
+    .vesna.sword-essence: Current Sword Essence (0 to 3, fractional while pinions refill it, e.g. 1.5)
+    .vesna.windborne-level: Level (1-3) of the next Windborne Sword while it can still be used in this Armed for Action instance, 0 otherwise
+    .vesna.windborne-lv3-left: Lv. 3 Windborne Swords left before Armed for Action ends (3, or 4 at C1), 0 when not Armed
+    .vesna.disciplinary-stacks: Current number of A1 Disciplinary Action stacks
+    .vesna.transpose: 1 while the C6 Windborne Sword Transpose window is open, 0 otherwise
+
+abilities:
+  - name: attack
+    note: While Armed for Action every hit deals Anemo DMG (non-overridable) and summons a wind pinion.
+    hitbox:
+      - name: N1
+        shape: Circle
+        center: Player
+        offset: [0, 0.5]
+        radius: 2
+        hitlag: { time: 0.03, scale: 0.01, defense_halt: true }
+
+      - name: N2
+        shape: Circle
+        center: Player
+        offset: [0, 0.5]
+        radius: 2
+        hitlag: { time: 0.03, scale: 0.01, defense_halt: true }
+
+      - name: N3-1
+        shape: Circle
+        center: Player
+        offset: [0, 0.4]
+        radius: 2.2
+
+      - name: N3-2
+        shape: Circle
+        center: Player
+        offset: [0, 0.4]
+        radius: 2.2
+        hitlag: { time: 0.03, scale: 0.01, defense_halt: true }
+
+      - name: N4
+        shape: Circle
+        center: Player
+        offset: [0, 0.5]
+        radius: 2.2
+        hitlag: { time: 0.03, scale: 0.01, defense_halt: true }
+
+      - name: N5
+        shape: Circle
+        center: Player
+        offset: [0, 0.5]
+        radius: 2.4
+        hitlag: { time: 0.03, scale: 0.01, defense_halt: true }
+
+      - name: N6
+        shape: Circle
+        center: Player
+        offset: [0, 0.6]
+        radius: 2.8
+        hitlag: { time: 0.06, scale: 0.01, defense_halt: true }
+
+      - name: Wind-Pinion
+        shape: Circle
+        center: PrimaryTarget
+        radius: 1.5
+        hitlag: { deployable: true }
+
+  - name: charge
+    note: Need to use attack right before charge.
+    hitbox:
+      - name: CA
+        shape: Circle
+        center: Player
+        offset: [0, 1]
+        radius: 2.8
+        hitlag: { time: 0.06, scale: 0.01, defense_halt: true }
+
+  - name: low_plunge
+    note: Previous action must be a jump buffed via Xianyun's burst or a Stellar Vortex detonation.
+    params:
+      collision: 0 for no collision dmg (default), 1 for collision dmg.
+    hitbox:
+      - name: Low_Plunge
+        shape: Circle
+        center: Player
+        offset: [0, 1]
+        radius: 3
+
+  - name: high_plunge
+    note: Previous action must be a jump buffed via Xianyun's burst or a Stellar Vortex detonation.
+    params:
+      collision: 0 for no collision dmg (default), 1 for collision dmg.
+    hitbox:
+      - name: High_Plunge
+        shape: Circle
+        center: Player
+        offset: [0, 1]
+        radius: 5
+
+  - name: skill
+    note: >-
+      Outside Armed for Action this is The Art of Victory (enters Armed for Action, +2 Sword Essence). While
+      Armed for Action with at least 1 Sword Essence it is Windborne Sword (Lv. 1, then Lv. 2, then Lv. 3).
+      At C6 the press right after a Lv. 3 Windborne Sword is Windborne Sword: Transpose instead.
+    hitbox:
+      - name: E-Initial
+        shape: Circle
+        center: Player
+        radius: 5
+
+      - name: E-Windborne-Lv1
+        shape: Box
+        center: Player
+        offset: [0, -1]
+        box: [3.5, 7]
+
+      - name: E-Windborne-Lv2
+        shape: Box
+        center: Player
+        offset: [0, -1]
+        box: [4, 8]
+
+      - name: E-Windborne-Lv2-Spirit-Blade
+        shape: Circle
+        center: PrimaryTarget
+        radius: 4
+
+      - name: E-Windborne-Lv3-Spirit-Blade
+        shape: Circle
+        center: PrimaryTarget
+        radius: 3.5
+
+      - name: E-Windborne-Lv3-Spirit-Blade-Final
+        shape: Circle
+        center: PrimaryTarget
+        radius: 5
+
+  - name: burst
+    hitbox:
+      - name: Q-Spirit-Blades
+        shape: Circle
+        center: Player
+        radius: 8
+
+  - name: cons
+    hitbox:
+      - name: C6-Transpose
+        shape: Box
+        center: Player
+        offset: [0, -1]
+        box: [4, 8]
+
+      - name: C6-Transpose-Spirit-Blade
+        shape: Circle
+        center: PrimaryTarget
+        radius: 4
