@@ -1,0 +1,153 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "lib": [
+      "es2023",
+      "dom",
+      "dom.iterable",
+      "webworker"
+    ],
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": false,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitReturns": true,
+    "noImplicitOverride": true,
+    "exactOptionalPropertyTypes": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "useDefineForClassFields": true,
+    "types": [
+      "vite/client",
+      "node"
+    ],
+    "paths": {
+      "@genshin-optimizer/common/database": [
+        "./genshin-optimizer-master/libs/common/database/src/index.ts"
+      ],
+      "@genshin-optimizer/common/pipeline": [
+        "./genshin-optimizer-master/libs/common/pipeline/src/index.ts"
+      ],
+      "@genshin-optimizer/common/util": [
+        "./genshin-optimizer-master/libs/common/util/src/index.ts"
+      ],
+      "@genshin-optimizer/game-opt/engine": [
+        "./genshin-optimizer-master/libs/game-opt/engine/src/index.ts"
+      ],
+      "@genshin-optimizer/game-opt/formula": [
+        "./genshin-optimizer-master/libs/game-opt/formula/src/index.ts"
+      ],
+      "@genshin-optimizer/game-opt/solver": [
+        "./genshin-optimizer-master/libs/game-opt/solver/src/index.ts"
+      ],
+      "@genshin-optimizer/gi/assets": [
+        "./genshin-optimizer-master/libs/gi/assets/src/index.ts"
+      ],
+      "@genshin-optimizer/gi/consts": [
+        "./genshin-optimizer-master/libs/gi/consts/src/index.ts"
+      ],
+      "@genshin-optimizer/gi/db": [
+        "./genshin-optimizer-master/libs/gi/db/src/index.ts"
+      ],
+      "@genshin-optimizer/gi/dm": [
+        "./genshin-optimizer-master/libs/gi/dm/src/mapping/index.ts"
+      ],
+      "@genshin-optimizer/gi/formula": [
+        "./genshin-optimizer-master/libs/gi/formula/src/index.ts"
+      ],
+      "@genshin-optimizer/gi/good": [
+        "./genshin-optimizer-master/libs/gi/good/src/index.ts"
+      ],
+      "@genshin-optimizer/gi/keymap": [
+        "./genshin-optimizer-master/libs/gi/keymap/src/index.ts"
+      ],
+      "@genshin-optimizer/gi/schema": [
+        "./genshin-optimizer-master/libs/gi/schema/src/index.ts"
+      ],
+      "@genshin-optimizer/gi/stats": [
+        "./genshin-optimizer-master/libs/gi/stats/src/index.ts"
+      ],
+      "@genshin-optimizer/gi/util": [
+        "./genshin-optimizer-master/libs/gi/util/src/index.ts"
+      ],
+      "@genshin-optimizer/gi/wr-types": [
+        "./genshin-optimizer-master/libs/gi/wr-types/src/index.ts"
+      ],
+      "@genshin-optimizer/pando/engine": [
+        "./genshin-optimizer-master/libs/pando/engine/src/index.ts"
+      ],
+      "@osim/core": [
+        "./packages/core/src/index.ts"
+      ],
+      "@osim/core/*": [
+        "./packages/core/src/*"
+      ],
+      "@osim/storage": [
+        "./packages/storage/src/index.ts"
+      ],
+      "@osim/storage/*": [
+        "./packages/storage/src/*"
+      ],
+      "@osim/inventory": [
+        "./packages/inventory/src/index.ts"
+      ],
+      "@osim/inventory/*": [
+        "./packages/inventory/src/*"
+      ],
+      "@osim/keymap": [
+        "./packages/keymap/src/index.ts"
+      ],
+      "@osim/keymap/*": [
+        "./packages/keymap/src/*"
+      ],
+      "@osim/config-gen": [
+        "./packages/config-gen/src/index.ts"
+      ],
+      "@osim/config-gen/*": [
+        "./packages/config-gen/src/*"
+      ],
+      "@osim/sim-runtime": [
+        "./packages/sim-runtime/src/index.ts"
+      ],
+      "@osim/sim-runtime/*": [
+        "./packages/sim-runtime/src/*"
+      ],
+      "@osim/results": [
+        "./packages/results/src/index.ts"
+      ],
+      "@osim/results/*": [
+        "./packages/results/src/*"
+      ],
+      "@osim/optimizer": [
+        "./packages/optimizer/src/index.ts"
+      ],
+      "@osim/optimizer/*": [
+        "./packages/optimizer/src/*"
+      ],
+      "@osim/workshop": [
+        "./packages/workshop/src/index.ts"
+      ],
+      "@osim/workshop/*": [
+        "./packages/workshop/src/*"
+      ],
+      "@osim/gcsl-editor": [
+        "./packages/gcsl-editor/src/index.ts"
+      ],
+      "@osim/gcsl-editor/*": [
+        "./packages/gcsl-editor/src/*"
+      ],
+      "@osim/ui": [
+        "./packages/ui/src/index.ts"
+      ],
+      "@osim/ui/*": [
+        "./packages/ui/src/*"
+      ]
+    }
+  }
+}

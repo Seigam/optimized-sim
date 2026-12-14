@@ -28,14 +28,13 @@ optimized-sim/
 │  ├─ keymap/                 # GO ↔ gcsim key mapping (generated table + exceptions)
 │  ├─ config-gen/             # Inventory + team + Workshop → gcsl setup lines
 │  ├─ sim-runtime/            # WASM worker pool, local server client, run queue, cancellation
-│  ├─ results/                # SimulationResult → summaries the screens need (distribution, shares, time series)
+│  ├─ results/                # SimulationResult → summaries the screens need (distribution, shares, time series); sample → event log, hit / buff breakdown
 │  ├─ optimizer/              # Candidate generation (Pando solver), prefilter, simulation verification pipeline
 │  ├─ workshop/               # Workshop schemas, validation, formula and engine mapping
 │  ├─ gcsl-editor/            # CodeMirror language package (from the gcsim editor package), locked regions, diagnostics
 │  └─ ui/                     # Design system: tokens, button, card, chip, switch, table, charts
-├─ engine/                    # git submodule: gcsim fork (AGPL), optimized-sim extensions live here
-├─ vendor/
-│  └─ genshin-optimizer/      # git submodule: GO fork (MIT), only libs/ is used
+├─ engine/                    # gcsim fork (AGPL), in this repository; optimized-sim extensions live here
+├─ genshin-optimizer-master/  # Genshin-only subset of GO (MIT), unmodified, committed (see "As built" below)
 ├─ tools/
 │  ├─ keymap-gen/             # Generates the mapping and compatibility table from the key lists of both projects
 │  ├─ wasm-build/             # Builds main.wasm from engine/ and copies it under apps/web/public
@@ -47,6 +46,19 @@ optimized-sim/
 ```
 
 Why submodules? Both upstream projects are under active development; on a game update we will need to pull data and new characters from them. Instead of copying, a fork + submodule lets us keep our own changes on a separate branch and merge from upstream.
+
+**As built (2026-12-14): no submodules.** The site is deployed by a static host (Vercel) that builds with plain
+`npm ci && npm run build`, so every build input is in the repository:
+- `engine/` is a copy of gcsim with our changes listed file by file in `engine/OSIM-CHANGES.md` (that list is how an
+  upstream sync is done); its WebAssembly build `apps/web/public/engine/` is committed with every engine change, so
+  the host needs no Go toolchain.
+- `genshin-optimizer-master/` holds only the Genshin libraries of Genshin Optimizer that our code reaches (computed
+  from tsc's file list and the production bundle): `gi/{assets,consts,db,dm,dm-localization (en only),formula,good,keymap,schema,stats,util,wr-types}`,
+  `common/{database,pipeline,util}`, `game-opt/{engine,formula,solver}`, `pando/engine`, plus GO's `LICENSE`,
+  `README.md`, `package.json` and `tsconfig.base.json` (the libraries' tsconfigs extend it); `master` at `39eccbe`.
+  No Honkai: Star Rail or Zenless Zone Zero code. Updating GO = replacing these folders from a newer GO commit;
+  using another GO library = copying that whole library from the same commit and adding its `tsconfig.base.json` path.
+- Upstream gcsim (`gcsim-main/`) stays out of the repository; only the parity check uses it.
 
 ## 3. Linking the GO libraries
 

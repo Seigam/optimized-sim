@@ -2,6 +2,10 @@
 
 Sizes are relative: **S** (≤ 1 day), **M** (2–4 days), **L** (1–2 weeks). At the end of each phase there is a working, demonstrable release.
 
+> **As built (2026-12-14):** 0.2 and 0.3 were done without submodules — `engine/` and a Genshin-only subset of GO
+> (`genshin-optimizer-master/`) are folders of this repository, npm instead of pnpm, no CI yet; see 02 "As built" and
+> README "What the build uses" / "Deploying (Vercel)".
+
 ## Phase 0 · Repo and infrastructure
 
 | # | Work item | Size | Acceptance criteria |

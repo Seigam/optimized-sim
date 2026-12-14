@@ -4,6 +4,9 @@
 
 - `engine/` → a GitHub fork of gcsim (e.g. `Seigam/optimized-sim-engine`), as a git submodule.
 - Branches: `upstream-main` (mirror of the upstream project), `osim` (our changes; the default branch).
+- *As built (2026-12-14):* `engine/` is a folder of this repository (no separate fork, no submodule); every change to the
+  upstream copy is listed in `engine/OSIM-CHANGES.md`, which is the guide for an upstream sync, and the WebAssembly build
+  is committed in `apps/web/public/engine/` (02 "As built").
 - Our code lives in **new files** as much as possible (`pkg/osim/...`, `internal/characters/osimgeneric/...`); touching upstream files is kept to a minimum so merging stays easy.
 - License: AGPL-3.0. The fork must be public; the address of the engine source is shown in the app's "About" section.
 
@@ -50,6 +53,15 @@ Rules:
 - If there is an unsupported character (not in gcsim), generation stops and the UI says "not in the simulation engine"; custom characters in the Workshop are run with the generic module (see 06).
 - Workshop lines come from the team's Workshop selections and the "Experiment content" switches.
 
+### 3a. Pasted gcsim configs (working copy)
+
+A script may carry its own setup, e.g. a full config pasted from gcsim. Its top-level `<name> char|add`, `target`,
+`energy` and `options` statements win: a member with a script `char` line gets no inventory lines, a script `target`
+replaces the default/Workshop enemy (with its energy line), a script `options` key overrides the generated one, and
+runs use those effective options. The optimizer cannot optimize a member whose build comes from the script.
+Lines such as `---- title ----` are not comments in gcsim (`-` is minus); the Issues panel names them and offers to
+comment them out.
+
 ## 4. Validation and diagnostics
 
 - On every edit (debounced), WASM `validateConfig` is called: a syntax error → a line/column marker in the editor.
@@ -72,6 +84,13 @@ Summaries the screens need are extracted from gcsim's `SimulationResult` (schema
 | Action counts, failed actions | `statistics.character_actions`, `statistics.failed_actions` |
 | Energy | `statistics.total_source_energy` + sample iteration |
 | Event log | `Sample.logs` (`GenerateSampleWithSeed` / WASM `sample`) |
+| Hit breakdown, buff impact | `Sample.logs` damage lines (stat mods, `pre_damage_mods`, `def_mods`, `resist_mods`), their `calc` lines and the flat-damage `pre_damage_mods` events (`sampleHits`, `buffImpact` in `hits.ts`); per source group (everything a member brings removed from each hit at once, not the sum of each buff alone): `effectWithout`, `buffGroupImpact` |
+
+The hit breakdown recomputes each hit with the engine's formula (`engine/pkg/enemy/damage.go`) and removes one buff
+at a time (everything else unchanged) to get the expected damage it added. A hit whose logged numbers are not
+reproduced within 0.1 % is `approximate` (no effects); what the log can't settle (CRIT Rate capped at 100 %, EM inside
+reaction damage, unknown stats) is an unknown effect, never a guess. Buff sources are resolved by an injectable
+`BuffSourceResolver` (app: Workshop items → engine map → `sampleBuffSources` team heuristic).
 
 ## 6. optimized-sim engine extension (later phase)
 
