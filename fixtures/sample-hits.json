@@ -1,0 +1,1958 @@
+{
+ "note": "Slice of a gcsim debug-iteration sample (Keqing / Pingmo (GI 7.4 beta, engine-bound) / Durin / Nicole). Only pre_damage_mods, damage and calc lines around 10 hits, in log order. Test data for @osim/results hit breakdown.",
+ "initial_character": "nicole",
+ "character_details": [
+  {
+   "name": "pingmo",
+   "element": "hydro",
+   "level": 100,
+   "max_level": 100,
+   "cons": 6,
+   "weapon": {
+    "name": "osimweaponpolearm",
+    "refine": 5,
+    "level": 90,
+    "max_level": 90
+   },
+   "talents": {
+    "attack": 1,
+    "skill": 10,
+    "burst": 10
+   }
+  },
+  {
+   "name": "keqing",
+   "element": "electro",
+   "level": 100,
+   "max_level": 100,
+   "cons": 6,
+   "weapon": {
+    "name": "beyondthechrysalis",
+    "refine": 5,
+    "level": 90,
+    "max_level": 90
+   },
+   "talents": {
+    "attack": 10,
+    "skill": 10,
+    "burst": 10
+   },
+   "sets": {
+    "thundersoother": 4
+   }
+  },
+  {
+   "name": "durin",
+   "element": "pyro",
+   "level": 100,
+   "max_level": 100,
+   "cons": 6,
+   "weapon": {
+    "name": "athameartis",
+    "refine": 5,
+    "level": 90,
+    "max_level": 90
+   },
+   "talents": {
+    "attack": 1,
+    "skill": 10,
+    "burst": 10
+   },
+   "sets": {
+    "adaycarvedfromrisingwinds": 4
+   }
+  },
+  {
+   "name": "nicole",
+   "element": "pyro",
+   "level": 100,
+   "max_level": 100,
+   "cons": 6,
+   "weapon": {
+    "name": "angelosheptades",
+    "refine": 5,
+    "level": 90,
+    "max_level": 90
+   },
+   "talents": {
+    "attack": 1,
+    "skill": 10,
+    "burst": 7
+   },
+   "sets": {
+    "celestialgift": 4
+   }
+  }
+ ],
+ "logs": [
+  {
+   "char_index": 3,
+   "ended": 10,
+   "event": "pre_damage_mods",
+   "frame": 10,
+   "logs": {
+    "addition": 4142.477564552927,
+    "before": 0,
+    "effect_ends_at": 1210,
+    "stacks_left": 7
+   },
+   "msg": "Nicole c4 proc dmg add"
+  },
+  {
+   "char_index": 3,
+   "ended": 10,
+   "event": "damage",
+   "frame": 10,
+   "logs": {
+    "abil": "Revelation: Uncreated Light",
+    "amp": "",
+    "angelos-heptades-atk": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.24"
+    ],
+    "attack-tag": 4,
+    "cata": "",
+    "celestialgift-2pc": [
+     "status: added",
+     "expiry_frame: -1",
+     "er: 0.2"
+    ],
+    "celestialgift-4pc-holder-pyro": [
+     "status: added",
+     "expiry_frame: 1201",
+     "pyro%: 0.4"
+    ],
+    "crit": false,
+    "damage": 26984.288785701527,
+    "ele": "pyro",
+    "grace-of-kenosis": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 708"
+    ],
+    "nicole-c2": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 300"
+    ],
+    "pingmo-c6-crit-dmg-buff": [
+     "status: rejected",
+     "reason: conditions not met"
+    ],
+    "pre_damage_mods": [
+     "pingmo-a4",
+     [
+      "status: rejected",
+      "reason: conditions not met"
+     ],
+     "pathfinders-light",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.58"
+     ]
+    ],
+    "pyro-res": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.25"
+    ],
+    "resist_mods": [
+     "nicole-c2-pyro",
+     [
+      "status: added",
+      "expiry_frame: 70",
+      "ele: pyro",
+      "amount: -0.25"
+     ]
+    ],
+    "source_frame": 1,
+    "target": 1
+   },
+   "msg": "Revelation: Uncreated Light"
+  },
+  {
+   "char_index": 3,
+   "ended": 10,
+   "event": "calc",
+   "frame": 10,
+   "logs": {
+    "abil": "Revelation: Uncreated Light",
+    "amp_mult_total": 0,
+    "atk_per": 2.650384,
+    "avg_crit_dmg": 32845.60012142133,
+    "avg_crit_dmg_react": 0,
+    "base_atk": 1159.5561158,
+    "base_def": 602.56714512,
+    "base_dmg": 20664.501160767435,
+    "base_hp": 11148.847944,
+    "bonus_dmg": 0.9800000000000001,
+    "catalyzed": false,
+    "cd": 0.7869999999999999,
+    "char_lvl": 100,
+    "cr": 0.276,
+    "damage": 26984.288785701527,
+    "damage_grp_mult": 1,
+    "def_adj": 0,
+    "def_mod": 0.6134969325153374,
+    "def_per": 0,
+    "dmg_if_crit": 48220.92406004862,
+    "dmg_if_crit_react": 0,
+    "ele": 12,
+    "ele_per": 0.4,
+    "elevation_bonus": 0,
+    "em": 75,
+    "em_bonus": 0,
+    "flat_atk": 1385,
+    "flat_def": 88,
+    "flat_dmg": 4142.477564552927,
+    "flat_hp": 5378,
+    "hp_per": 0.373,
+    "ignore_def": 0.4,
+    "is_crit": false,
+    "melt_vape": false,
+    "pre_amp_dmg": 26984.288785701527,
+    "pre_crit_dmg": 26984.288785701527,
+    "pre_crit_dmg_react": 0,
+    "react_base_dmg_bonus": 0,
+    "react_bonus": 0,
+    "react_mult": 0,
+    "reaction_type": "",
+    "res": -0.15,
+    "res_mod": 1.075,
+    "src_frame": 1,
+    "talent": 2.941,
+    "target": 1,
+    "target_lvl": 110,
+    "total_scaling": 5617.825092218467,
+    "use_def": false,
+    "use_em": false,
+    "use_hp": false
+   },
+   "msg": "Revelation: Uncreated Light"
+  },
+  {
+   "char_index": 0,
+   "ended": 139,
+   "event": "pre_damage_mods",
+   "frame": 139,
+   "logs": {
+    "addition": 4467.1532769769265,
+    "before": 0,
+    "effect_ends_at": 1210,
+    "stacks_left": 7
+   },
+   "msg": "Nicole c4 proc dmg add"
+  },
+  {
+   "char_index": 0,
+   "ended": 139,
+   "event": "damage",
+   "frame": 139,
+   "logs": {
+    "abil": "Sanctifying Strains",
+    "amp": "vaporize",
+    "attack-tag": 4,
+    "cata": "",
+    "celestialgift-4pc-active-buff": [
+     "status: added",
+     "expiry_frame: 1201",
+     "hydro%: 0.4"
+    ],
+    "celestialgift-4pc-holder-pyro": [
+     "status: added",
+     "expiry_frame: 1201",
+     "pyro%: 0.4"
+    ],
+    "crit": false,
+    "damage": 57953.82777786013,
+    "ele": "hydro",
+    "grace-of-kenosis": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 708"
+    ],
+    "guidance-of-theosis": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 300"
+    ],
+    "nicole-c2": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 300"
+    ],
+    "osim-stack-wsa_bol6l1y2h-.4.1": [
+     "status: added",
+     "expiry_frame: 539",
+     "dmg%: 0.3"
+    ],
+    "osim-stack-wsw_XAwhLN8TxC.0": [
+     "status: added",
+     "expiry_frame: 1319",
+     "atk%: 0.4"
+    ],
+    "osim-wsa_bol6l1y2h-.2.0@custom:wsc_o76EId5noh": [
+     "status: added",
+     "expiry_frame: -1",
+     "er: 0.2"
+    ],
+    "pingmo-c1": [
+     "status: rejected",
+     "reason: conditions not met"
+    ],
+    "pingmo-c6-crit-dmg-buff": [
+     "status: rejected",
+     "reason: conditions not met"
+    ],
+    "pingmo-grand-accord": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.3"
+    ],
+    "pre_damage_mods": [
+     "pingmo-a4",
+     [
+      "status: rejected",
+      "reason: conditions not met"
+     ],
+     "keqing-c4-accord",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.2"
+     ],
+     "pathfinders-light",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.58"
+     ],
+     "osim-wsa_bol6l1y2h-.4.0@custom:wsc_o76EId5noh-atk",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.25"
+     ]
+    ],
+    "pyro-res": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.25"
+    ],
+    "resist_mods": [
+     "nicole-c2-hydro",
+     [
+      "status: added",
+      "expiry_frame: 199",
+      "ele: hydro",
+      "amount: -0.25"
+     ]
+    ],
+    "source_frame": 119,
+    "target": 1
+   },
+   "msg": "Sanctifying Strains"
+  },
+  {
+   "char_index": 0,
+   "ended": 139,
+   "event": "pre_damage_mods",
+   "frame": 139,
+   "logs": {},
+   "msg": "Sanctifying Strains [React Bonus]"
+  },
+  {
+   "char_index": 0,
+   "ended": 139,
+   "event": "calc",
+   "frame": 139,
+   "logs": {
+    "abil": "Sanctifying Strains",
+    "amp_mult_total": 2,
+    "atk_per": 1.5150000000000001,
+    "avg_crit_dmg": 62661.14047872807,
+    "avg_crit_dmg_react": 125322.28095745614,
+    "base_atk": 1113.81527,
+    "base_def": 868.4540138,
+    "base_dmg": 13747.524416845477,
+    "base_hp": 13247.4548864,
+    "bonus_dmg": 2.196,
+    "catalyzed": false,
+    "cd": 1.6933,
+    "char_lvl": 100,
+    "cr": 0.6865,
+    "damage": 57953.82777786013,
+    "damage_grp_mult": 1,
+    "def_adj": 0,
+    "def_mod": 0.6134969325153374,
+    "def_per": 0.073,
+    "dmg_if_crit": 78043.52217705535,
+    "dmg_if_crit_react": 156087.0443541107,
+    "ele": 13,
+    "ele_per": 0.8660000000000001,
+    "elevation_bonus": 0,
+    "em": 0,
+    "em_bonus": 0,
+    "flat_atk": 1637,
+    "flat_def": 44,
+    "flat_dmg": 4467.1532769769265,
+    "flat_hp": 5079,
+    "hp_per": 0.105,
+    "ignore_def": 0.4,
+    "is_crit": false,
+    "melt_vape": true,
+    "pre_amp_dmg": 28976.913888930067,
+    "pre_crit_dmg": 28976.913888930067,
+    "pre_crit_dmg_react": 57953.82777786013,
+    "react_base_dmg_bonus": 0,
+    "react_bonus": 0,
+    "react_mult": 2,
+    "reaction_type": "vaporize",
+    "res": -0.15,
+    "res_mod": 1.075,
+    "src_frame": 119,
+    "talent": 2.091,
+    "target": 1,
+    "target_lvl": 110,
+    "total_scaling": 4438.24540405,
+    "use_def": false,
+    "use_em": false,
+    "use_hp": false
+   },
+   "msg": "Sanctifying Strains"
+  },
+  {
+   "char_index": 1,
+   "ended": 343,
+   "event": "damage",
+   "frame": 343,
+   "logs": {
+    "abil": "electrocharged",
+    "amp": "",
+    "attack-tag": 19,
+    "cata": "",
+    "crit": false,
+    "damage": 4730.515005098038,
+    "def_mods": [
+     "pingmo-c4",
+     [
+      "status: added",
+      "expiry_frame: 509",
+      "amount: -0.3"
+     ],
+     "durin-c6",
+     [
+      "status: added",
+      "expiry_frame: 675",
+      "amount: -0.3"
+     ]
+    ],
+    "ele": "electro",
+    "pre_damage_mods": null,
+    "resist_mods": [
+     "nicole-c2-electro",
+     [
+      "status: added",
+      "expiry_frame: 403",
+      "ele: electro",
+      "amount: -0.25"
+     ]
+    ],
+    "source_frame": 333,
+    "target": 1
+   },
+   "msg": "electrocharged"
+  },
+  {
+   "char_index": 1,
+   "ended": 343,
+   "event": "calc",
+   "frame": 343,
+   "logs": {
+    "abil": "electrocharged",
+    "amp_mult_total": 0,
+    "atk_per": 0,
+    "avg_crit_dmg": 4730.515005098038,
+    "avg_crit_dmg_react": 0,
+    "base_atk": 0,
+    "base_def": 0,
+    "base_dmg": 4400.4790745098035,
+    "base_hp": 0,
+    "bonus_dmg": 0,
+    "catalyzed": false,
+    "cd": 0,
+    "char_lvl": 100,
+    "cr": 0,
+    "damage": 4730.515005098038,
+    "damage_grp_mult": 1,
+    "def_adj": -0.6,
+    "def_mod": 1,
+    "def_per": 0,
+    "dmg_if_crit": 4730.515005098038,
+    "dmg_if_crit_react": 0,
+    "ele": 15,
+    "ele_per": 0,
+    "elevation_bonus": 0,
+    "em": 40,
+    "em_bonus": 0,
+    "flat_atk": 0,
+    "flat_def": 0,
+    "flat_dmg": 4400.4790745098035,
+    "flat_hp": 0,
+    "hp_per": 0,
+    "ignore_def": 1,
+    "is_crit": false,
+    "melt_vape": false,
+    "pre_amp_dmg": 4730.515005098038,
+    "pre_crit_dmg": 4730.515005098038,
+    "pre_crit_dmg_react": 0,
+    "react_base_dmg_bonus": 0,
+    "react_bonus": 0,
+    "react_mult": 0,
+    "reaction_type": "",
+    "res": -0.15,
+    "res_mod": 1.075,
+    "src_frame": 333,
+    "talent": 0,
+    "target": 1,
+    "target_lvl": 110,
+    "total_scaling": 0,
+    "use_def": false,
+    "use_em": false,
+    "use_hp": false
+   },
+   "msg": "electrocharged"
+  },
+  {
+   "char_index": 2,
+   "ended": 351,
+   "event": "damage",
+   "frame": 351,
+   "logs": {
+    "abil": "overload",
+    "amp": "",
+    "attack-tag": 17,
+    "cata": "",
+    "crit": false,
+    "damage": 5757.156625,
+    "def_mods": [
+     "pingmo-c4",
+     [
+      "status: added",
+      "expiry_frame: 509",
+      "amount: -0.3"
+     ],
+     "durin-c6",
+     [
+      "status: added",
+      "expiry_frame: 710",
+      "amount: -0.3"
+     ]
+    ],
+    "ele": "pyro",
+    "pre_damage_mods": null,
+    "resist_mods": [
+     "nicole-c2-pyro",
+     [
+      "status: added",
+      "expiry_frame: 406",
+      "ele: pyro",
+      "amount: -0.25"
+     ],
+     "durin-a1-pyro",
+     [
+      "status: added",
+      "expiry_frame: 710",
+      "ele: pyro",
+      "amount: -0.35000000000000003"
+     ]
+    ],
+    "source_frame": 350,
+    "target": 1
+   },
+   "msg": "overload"
+  },
+  {
+   "char_index": 2,
+   "ended": 351,
+   "event": "calc",
+   "frame": 351,
+   "logs": {
+    "abil": "overload",
+    "amp_mult_total": 0,
+    "atk_per": 0,
+    "avg_crit_dmg": 5757.156625,
+    "avg_crit_dmg_react": 0,
+    "base_atk": 0,
+    "base_def": 0,
+    "base_dmg": 4605.7253,
+    "base_hp": 0,
+    "bonus_dmg": 0,
+    "catalyzed": false,
+    "cd": 0,
+    "char_lvl": 100,
+    "cr": 0,
+    "damage": 5757.156625,
+    "damage_grp_mult": 1,
+    "def_adj": -0.6,
+    "def_mod": 1,
+    "def_per": 0,
+    "dmg_if_crit": 5757.156625,
+    "dmg_if_crit_react": 0,
+    "ele": 12,
+    "ele_per": 0,
+    "elevation_bonus": 0,
+    "em": 0,
+    "em_bonus": 0,
+    "flat_atk": 0,
+    "flat_def": 0,
+    "flat_dmg": 4605.7253,
+    "flat_hp": 0,
+    "hp_per": 0,
+    "ignore_def": 1,
+    "is_crit": false,
+    "melt_vape": false,
+    "pre_amp_dmg": 5757.156625,
+    "pre_crit_dmg": 5757.156625,
+    "pre_crit_dmg_react": 0,
+    "react_base_dmg_bonus": 0,
+    "react_bonus": 0,
+    "react_mult": 0,
+    "reaction_type": "",
+    "res": -0.5,
+    "res_mod": 1.25,
+    "src_frame": 350,
+    "talent": 0,
+    "target": 1,
+    "target_lvl": 110,
+    "total_scaling": 0,
+    "use_def": false,
+    "use_em": false,
+    "use_hp": false
+   },
+   "msg": "overload"
+  },
+  {
+   "char_index": 1,
+   "ended": 395,
+   "event": "pre_damage_mods",
+   "frame": 395,
+   "logs": {
+    "abil": "Normal 0",
+    "dmg_added": 6976.799999999999,
+    "on_field": true,
+    "stacks_left": 1
+   },
+   "msg": "pingmo cleansing consumed"
+  },
+  {
+   "char_index": 1,
+   "ended": 395,
+   "event": "pre_damage_mods",
+   "frame": 395,
+   "logs": {
+    "addition": 3344.0528250601196,
+    "before": 6976.799999999999,
+    "effect_ends_at": 0,
+    "stacks_left": 17
+   },
+   "msg": "Durin C1 proc dmg add"
+  },
+  {
+   "char_index": 1,
+   "ended": 395,
+   "event": "pre_damage_mods",
+   "frame": 395,
+   "logs": {
+    "addition": 4467.1532769769265,
+    "before": 10320.85282506012,
+    "effect_ends_at": 1216,
+    "stacks_left": 3
+   },
+   "msg": "Nicole c4 proc dmg add"
+  },
+  {
+   "char_index": 1,
+   "ended": 395,
+   "event": "damage",
+   "frame": 395,
+   "logs": {
+    "abil": "Normal 0",
+    "amp": "",
+    "athameartis-team-buff": [
+     "status: added",
+     "expiry_frame: 477",
+     "atk%: 0.56"
+    ],
+    "attack-tag": 1,
+    "beyond-the-chrysalis-crit-dmg": [
+     "status: added",
+     "expiry_frame: 914",
+     "cd: 1.2"
+    ],
+    "cata": "",
+    "celestialgift-4pc-active-buff": [
+     "status: added",
+     "expiry_frame: 1207",
+     "electro%: 0.4"
+    ],
+    "celestialgift-4pc-holder-pyro": [
+     "status: added",
+     "expiry_frame: 1207",
+     "pyro%: 0.4"
+    ],
+    "crit": false,
+    "damage": 73890.98994093803,
+    "def_mods": [
+     "pingmo-c4",
+     [
+      "status: added",
+      "expiry_frame: 729",
+      "amount: -0.3"
+     ],
+     "durin-c6",
+     [
+      "status: added",
+      "expiry_frame: 716",
+      "amount: -0.3"
+     ]
+    ],
+    "durin-c2-electro": [
+     "status: added",
+     "expiry_frame: 716",
+     "electro%: 0.5"
+    ],
+    "durin-c2-hydro": [
+     "status: added",
+     "expiry_frame: 657",
+     "hydro%: 0.5"
+    ],
+    "durin-c2-pyro": [
+     "status: added",
+     "expiry_frame: 716",
+     "pyro%: 0.5"
+    ],
+    "ele": "electro",
+    "grace-of-kenosis": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 708"
+    ],
+    "guidance-of-theosis": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 300"
+    ],
+    "keqing-c1-thunderbrand": [
+     "status: added",
+     "expiry_frame: 939",
+     "electro%: 0.15"
+    ],
+    "keqing-c4": [
+     "status: added",
+     "expiry_frame: 952",
+     "atk%: 0.25"
+    ],
+    "keqing-c6-attack": [
+     "status: added",
+     "expiry_frame: 865",
+     "cd: 0.06",
+     "electro%: 0.06"
+    ],
+    "keqing-c6-skill": [
+     "status: added",
+     "expiry_frame: 794",
+     "cd: 0.06",
+     "electro%: 0.06"
+    ],
+    "nicole-c2": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 300"
+    ],
+    "osim-stack-wsa_bol6l1y2h-.4.1": [
+     "status: added",
+     "expiry_frame: 559",
+     "dmg%: 0.3"
+    ],
+    "osim-stack-wsw_XAwhLN8TxC.0": [
+     "status: added",
+     "expiry_frame: 1319",
+     "atk%: 0.4"
+    ],
+    "pingmo-c6-crit-dmg-buff": [
+     "status: added",
+     "expiry_frame: -1",
+     "cd: 1"
+    ],
+    "pingmo-grand-accord": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.3"
+    ],
+    "pre_damage_mods": [
+     "ts-4pc",
+     [
+      "status: rejected",
+      "reason: conditions not met"
+     ],
+     "pingmo-a4",
+     [
+      "status: rejected",
+      "reason: conditions not met"
+     ],
+     "keqing-c4-accord",
+     [
+      "status: rejected",
+      "reason: conditions not met"
+     ],
+     "pathfinders-light",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.58"
+     ],
+     "keqing-c4-thunderbrand",
+     [
+      "status: added",
+      "expiry_frame: 969",
+      "dmg%: 0.2"
+     ]
+    ],
+    "pyro-res": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.25"
+    ],
+    "resist_mods": [
+     "nicole-c2-electro",
+     [
+      "status: added",
+      "expiry_frame: 455",
+      "ele: electro",
+      "amount: -0.25"
+     ],
+     "durin-a1-electro",
+     [
+      "status: added",
+      "expiry_frame: 716",
+      "ele: electro",
+      "amount: -0.35000000000000003"
+     ]
+    ],
+    "source_frame": 395,
+    "target": 1
+   },
+   "msg": "Normal 0"
+  },
+  {
+   "char_index": 1,
+   "ended": 395,
+   "event": "pre_damage_mods",
+   "frame": 395,
+   "logs": {},
+   "msg": "electrocharged [React Bonus]"
+  },
+  {
+   "char_index": 1,
+   "ended": 395,
+   "event": "calc",
+   "frame": 395,
+   "logs": {
+    "abil": "Normal 0",
+    "amp_mult_total": 0,
+    "atk_per": 2.612,
+    "avg_crit_dmg": 372635.8261823773,
+    "avg_crit_dmg_react": 0,
+    "base_atk": 1069.871289,
+    "base_def": 856.1063264,
+    "base_dmg": 19916.36585706231,
+    "base_hp": 14034.4324648,
+    "bonus_dmg": 2.716,
+    "catalyzed": false,
+    "cd": 4.796023999999999,
+    "char_lvl": 100,
+    "cr": 0.8430000000000001,
+    "damage": 73890.98994093803,
+    "damage_grp_mult": 1,
+    "def_adj": -0.6,
+    "def_mod": 0.7987220447284344,
+    "def_per": 0.051,
+    "dmg_if_crit": 428273.95108143537,
+    "dmg_if_crit_react": 0,
+    "ele": 15,
+    "ele_per": 1.6360000000000001,
+    "elevation_bonus": 0,
+    "em": 40,
+    "em_bonus": 0,
+    "flat_atk": 1635,
+    "flat_def": 44,
+    "flat_dmg": 14788.006102037045,
+    "flat_hp": 4989,
+    "hp_per": 0,
+    "ignore_def": 0.4,
+    "is_crit": false,
+    "melt_vape": false,
+    "pre_amp_dmg": 73890.98994093803,
+    "pre_crit_dmg": 73890.98994093803,
+    "pre_crit_dmg_react": 0,
+    "react_base_dmg_bonus": 0,
+    "react_bonus": 0,
+    "react_mult": 0,
+    "reaction_type": "",
+    "res": -0.5,
+    "res_mod": 1.25,
+    "src_frame": 395,
+    "talent": 0.9325349999999999,
+    "target": 1,
+    "target_lvl": 110,
+    "total_scaling": 5499.375095867999,
+    "use_def": false,
+    "use_em": false,
+    "use_hp": false
+   },
+   "msg": "Normal 0"
+  },
+  {
+   "char_index": 1,
+   "ended": 425,
+   "event": "pre_damage_mods",
+   "frame": 425,
+   "logs": {
+    "abil": "Charge 0",
+    "dmg_added": 6976.799999999999,
+    "on_field": true,
+    "stacks_left": 0
+   },
+   "msg": "pingmo cleansing consumed"
+  },
+  {
+   "char_index": 1,
+   "ended": 425,
+   "event": "pre_damage_mods",
+   "frame": 425,
+   "logs": {
+    "addition": 3344.0528250601196,
+    "before": 6976.799999999999,
+    "effect_ends_at": 0,
+    "stacks_left": 16
+   },
+   "msg": "Durin C1 proc dmg add"
+  },
+  {
+   "char_index": 1,
+   "ended": 425,
+   "event": "pre_damage_mods",
+   "frame": 425,
+   "logs": {
+    "addition": 4467.1532769769265,
+    "before": 10320.85282506012,
+    "effect_ends_at": 1222,
+    "stacks_left": 2
+   },
+   "msg": "Nicole c4 proc dmg add"
+  },
+  {
+   "char_index": 1,
+   "ended": 425,
+   "event": "damage",
+   "frame": 425,
+   "logs": {
+    "abil": "Charge 0",
+    "amp": "",
+    "athameartis-team-buff": [
+     "status: added",
+     "expiry_frame: 531",
+     "atk%: 0.56"
+    ],
+    "attack-tag": 2,
+    "beyond-the-chrysalis-crit-dmg": [
+     "status: added",
+     "expiry_frame: 920",
+     "cd: 1.2"
+    ],
+    "cata": "",
+    "celestialgift-4pc-active-buff": [
+     "status: added",
+     "expiry_frame: 1213",
+     "electro%: 0.4"
+    ],
+    "celestialgift-4pc-holder-pyro": [
+     "status: added",
+     "expiry_frame: 1213",
+     "pyro%: 0.4"
+    ],
+    "crit": false,
+    "damage": 112155.8132058181,
+    "def_mods": [
+     "pingmo-c4",
+     [
+      "status: added",
+      "expiry_frame: 729",
+      "amount: -0.3"
+     ],
+     "durin-c6",
+     [
+      "status: added",
+      "expiry_frame: 768",
+      "amount: -0.3"
+     ]
+    ],
+    "durin-c2-electro": [
+     "status: added",
+     "expiry_frame: 722",
+     "electro%: 0.5"
+    ],
+    "durin-c2-hydro": [
+     "status: added",
+     "expiry_frame: 663",
+     "hydro%: 0.5"
+    ],
+    "durin-c2-pyro": [
+     "status: added",
+     "expiry_frame: 722",
+     "pyro%: 0.5"
+    ],
+    "ele": "electro",
+    "grace-of-kenosis": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 708"
+    ],
+    "guidance-of-theosis": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 300"
+    ],
+    "keqing-c1-thunderbrand": [
+     "status: added",
+     "expiry_frame: 945",
+     "electro%: 0.15"
+    ],
+    "keqing-c4": [
+     "status: added",
+     "expiry_frame: 1001",
+     "atk%: 0.25"
+    ],
+    "keqing-c6-attack": [
+     "status: added",
+     "expiry_frame: 871",
+     "cd: 0.06",
+     "electro%: 0.06"
+    ],
+    "keqing-c6-charge": [
+     "status: added",
+     "expiry_frame: 884",
+     "cd: 0.06",
+     "electro%: 0.06"
+    ],
+    "keqing-c6-skill": [
+     "status: added",
+     "expiry_frame: 800",
+     "cd: 0.06",
+     "electro%: 0.06"
+    ],
+    "nicole-c2": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 300"
+    ],
+    "osim-stack-wsa_bol6l1y2h-.4.1": [
+     "status: added",
+     "expiry_frame: 559",
+     "dmg%: 0.3"
+    ],
+    "osim-stack-wsw_XAwhLN8TxC.0": [
+     "status: added",
+     "expiry_frame: 1319",
+     "atk%: 0.4"
+    ],
+    "osim-stack-wsw_XAwhLN8TxC.1": [
+     "status: added",
+     "expiry_frame: 635",
+     "pyro%: 0.48",
+     "hydro%: 0.48",
+     "cryo%: 0.48",
+     "electro%: 0.48",
+     "anemo%: 0.48",
+     "geo%: 0.48",
+     "dendro%: 0.48"
+    ],
+    "pingmo-c6-crit-dmg-buff": [
+     "status: added",
+     "expiry_frame: -1",
+     "cd: 1"
+    ],
+    "pingmo-grand-accord": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.3"
+    ],
+    "pre_damage_mods": [
+     "ts-4pc",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.35"
+     ],
+     "pingmo-a4",
+     [
+      "status: rejected",
+      "reason: conditions not met"
+     ],
+     "keqing-c4-accord",
+     [
+      "status: rejected",
+      "reason: conditions not met"
+     ],
+     "pathfinders-light",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.58"
+     ],
+     "keqing-c4-thunderbrand",
+     [
+      "status: added",
+      "expiry_frame: 1008",
+      "dmg%: 0.2"
+     ]
+    ],
+    "pyro-res": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.25"
+    ],
+    "resist_mods": [
+     "nicole-c2-electro",
+     [
+      "status: added",
+      "expiry_frame: 485",
+      "ele: electro",
+      "amount: -0.25"
+     ],
+     "durin-a1-electro",
+     [
+      "status: added",
+      "expiry_frame: 722",
+      "ele: electro",
+      "amount: -0.35000000000000003"
+     ]
+    ],
+    "source_frame": 404,
+    "target": 1
+   },
+   "msg": "Charge 0"
+  },
+  {
+   "char_index": 1,
+   "ended": 425,
+   "event": "calc",
+   "frame": 425,
+   "logs": {
+    "abil": "Charge 0",
+    "amp_mult_total": 0,
+    "atk_per": 2.612,
+    "avg_crit_dmg": 571280.0165280735,
+    "avg_crit_dmg_react": 0,
+    "base_atk": 1069.871289,
+    "base_def": 856.1063264,
+    "base_dmg": 24388.897635029836,
+    "base_hp": 14034.4324648,
+    "bonus_dmg": 3.606,
+    "catalyzed": false,
+    "cd": 4.856023999999999,
+    "char_lvl": 100,
+    "cr": 0.8430000000000001,
+    "damage": 112155.8132058181,
+    "damage_grp_mult": 1,
+    "def_adj": -0.6,
+    "def_mod": 0.7987220447284344,
+    "def_per": 0.051,
+    "dmg_if_crit": 656787.1338727876,
+    "dmg_if_crit_react": 0,
+    "ele": 15,
+    "ele_per": 2.176,
+    "elevation_bonus": 0,
+    "em": 40,
+    "em_bonus": 0,
+    "flat_atk": 1635,
+    "flat_def": 44,
+    "flat_dmg": 14788.006102037045,
+    "flat_hp": 4989,
+    "hp_per": 0,
+    "ignore_def": 0.4,
+    "is_crit": false,
+    "melt_vape": false,
+    "pre_amp_dmg": 112155.8132058181,
+    "pre_crit_dmg": 112155.8132058181,
+    "pre_crit_dmg_react": 0,
+    "react_base_dmg_bonus": 0,
+    "react_bonus": 0,
+    "react_mult": 0,
+    "reaction_type": "",
+    "res": -0.5,
+    "res_mod": 1.25,
+    "src_frame": 404,
+    "talent": 1.745815,
+    "target": 1,
+    "target_lvl": 110,
+    "total_scaling": 5499.375095867999,
+    "use_def": false,
+    "use_em": false,
+    "use_hp": false
+   },
+   "msg": "Charge 0"
+  },
+  {
+   "char_index": 2,
+   "ended": 467,
+   "event": "pre_damage_mods",
+   "frame": 467,
+   "logs": {
+    "addition": 4467.1532769769265,
+    "before": 0,
+    "effect_ends_at": 1210,
+    "stacks_left": 1
+   },
+   "msg": "Nicole c4 proc dmg add"
+  },
+  {
+   "char_index": 2,
+   "ended": 467,
+   "event": "damage",
+   "frame": 467,
+   "logs": {
+    "a-day-carved-from-rising-winds-2pc": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.18"
+    ],
+    "abil": "Dragon of White Flame",
+    "amp": "vaporize",
+    "attack-tag": 6,
+    "blade-of-the-daylight-hours-buff": [
+     "status: added",
+     "expiry_frame: 588",
+     "atk%: 0.7"
+    ],
+    "blessing-of-pastoral-winds": [
+     "status: added",
+     "expiry_frame: 768",
+     "atk%: 0.25"
+    ],
+    "cata": "",
+    "celestialgift-4pc-active-buff": [
+     "status: added",
+     "expiry_frame: 1201",
+     "electro%: 0.4"
+    ],
+    "celestialgift-4pc-holder-pyro": [
+     "status: added",
+     "expiry_frame: 1201",
+     "pyro%: 0.4"
+    ],
+    "crit": true,
+    "damage": 599309.8895607516,
+    "def_mods": [
+     "pingmo-c4",
+     [
+      "status: added",
+      "expiry_frame: 729",
+      "amount: -0.3"
+     ],
+     "durin-c6",
+     [
+      "status: added",
+      "expiry_frame: 774",
+      "amount: -0.3"
+     ]
+    ],
+    "durin-c2-electro": [
+     "status: added",
+     "expiry_frame: 710",
+     "electro%: 0.5"
+    ],
+    "durin-c2-hydro": [
+     "status: added",
+     "expiry_frame: 651",
+     "hydro%: 0.5"
+    ],
+    "durin-c2-pyro": [
+     "status: added",
+     "expiry_frame: 710",
+     "pyro%: 0.5"
+    ],
+    "ele": "pyro",
+    "grace-of-kenosis": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 708"
+    ],
+    "guidance-of-theosis": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 300"
+    ],
+    "nicole-c2": [
+     "status: added",
+     "expiry_frame: 1209",
+     "atk: 300"
+    ],
+    "osim-stack-wsw_XAwhLN8TxC.0": [
+     "status: added",
+     "expiry_frame: 1319",
+     "atk%: 0.4"
+    ],
+    "osim-stack-wsw_XAwhLN8TxC.1": [
+     "status: added",
+     "expiry_frame: 635",
+     "pyro%: 0.48",
+     "hydro%: 0.48",
+     "cryo%: 0.48",
+     "electro%: 0.48",
+     "anemo%: 0.48",
+     "geo%: 0.48",
+     "dendro%: 0.48"
+    ],
+    "pingmo-c6-crit-dmg-buff": [
+     "status: added",
+     "expiry_frame: -1",
+     "cd: 1"
+    ],
+    "pre_damage_mods": [
+     "pingmo-a4",
+     [
+      "status: rejected",
+      "reason: conditions not met"
+     ],
+     "durin-c4",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.4"
+     ],
+     "athame-burst-cd",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "cd: 0.32"
+     ],
+     "pathfinders-light",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.29"
+     ]
+    ],
+    "pyro-res": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.25"
+    ],
+    "resist_mods": [
+     "nicole-c2-pyro",
+     [
+      "status: added",
+      "expiry_frame: 525",
+      "ele: pyro",
+      "amount: -0.25"
+     ],
+     "durin-a1-pyro",
+     [
+      "status: added",
+      "expiry_frame: 827",
+      "ele: pyro",
+      "amount: -0.35000000000000003"
+     ]
+    ],
+    "resolve-of-pastoral-winds": [
+     "status: added",
+     "expiry_frame: 768",
+     "cr: 0.2"
+    ],
+    "source_frame": 467,
+    "target": 1
+   },
+   "msg": "Dragon of White Flame"
+  },
+  {
+   "char_index": 2,
+   "ended": 467,
+   "event": "pre_damage_mods",
+   "frame": 467,
+   "logs": {},
+   "msg": "overload [React Bonus]"
+  },
+  {
+   "char_index": 2,
+   "ended": 467,
+   "event": "pre_damage_mods",
+   "frame": 467,
+   "logs": {},
+   "msg": "Dragon of White Flame [React Bonus]"
+  },
+  {
+   "char_index": 2,
+   "ended": 467,
+   "event": "calc",
+   "frame": 467,
+   "logs": {
+    "abil": "Dragon of White Flame",
+    "amp_mult_total": 1.5,
+    "atk_per": 2.811,
+    "avg_crit_dmg": 398513.8789525913,
+    "avg_crit_dmg_react": 597770.8184288869,
+    "base_atk": 1032.9103582,
+    "base_def": 880.8017012,
+    "base_dmg": 24082.391800038946,
+    "base_hp": 13313.0363096,
+    "bonus_dmg": 2.07,
+    "catalyzed": false,
+    "cd": 3.868,
+    "char_lvl": 100,
+    "cr": 0.9967679999999999,
+    "damage": 599309.8895607516,
+    "damage_grp_mult": 1,
+    "def_adj": -0.6,
+    "def_mod": 0.8880994671403197,
+    "def_per": 0.073,
+    "dmg_if_crit": 399539.92637383443,
+    "dmg_if_crit_react": 599309.8895607516,
+    "ele": 12,
+    "ele_per": 1.38,
+    "elevation_bonus": 0,
+    "em": 0,
+    "em_bonus": 0,
+    "flat_atk": 1637,
+    "flat_def": 44,
+    "flat_dmg": 4467.1532769769265,
+    "flat_hp": 5079,
+    "hp_per": 0.105,
+    "ignore_def": 0.7,
+    "is_crit": true,
+    "melt_vape": true,
+    "pre_amp_dmg": 399539.92637383443,
+    "pre_crit_dmg": 82074.75890999063,
+    "pre_crit_dmg_react": 123112.13836498595,
+    "react_base_dmg_bonus": 0,
+    "react_bonus": 0,
+    "react_mult": 1.5,
+    "reaction_type": "vaporize",
+    "res": -0.5,
+    "res_mod": 1.25,
+    "src_frame": 467,
+    "talent": 3.519425,
+    "target": 1,
+    "target_lvl": 110,
+    "total_scaling": 5573.4213751002,
+    "use_def": false,
+    "use_em": false,
+    "use_hp": false
+   },
+   "msg": "Dragon of White Flame"
+  },
+  {
+   "char_index": 0,
+   "ended": 1702,
+   "event": "pre_damage_mods",
+   "frame": 1702,
+   "logs": {
+    "abil": "Type 3 Pingmo Vista (Arbored Zithersong)",
+    "dmg_added": 3098.25,
+    "on_field": false,
+    "stacks_left": 4
+   },
+   "msg": "pingmo cleansing consumed"
+  },
+  {
+   "char_index": 0,
+   "ended": 1702,
+   "event": "pre_damage_mods",
+   "frame": 1702,
+   "logs": {
+    "addition": 4467.1532769769265,
+    "before": 3098.25,
+    "effect_ends_at": 2200,
+    "stacks_left": 4
+   },
+   "msg": "Nicole c4 proc dmg add"
+  },
+  {
+   "char_index": 0,
+   "ended": 1702,
+   "event": "damage",
+   "frame": 1702,
+   "logs": {
+    "abil": "Type 3 Pingmo Vista (Arbored Zithersong)",
+    "amp": "",
+    "athameartis-team-buff": [
+     "status: added",
+     "expiry_frame: 1731",
+     "atk%: 0.56"
+    ],
+    "attack-tag": 6,
+    "cata": "",
+    "celestialgift-4pc-active-buff": [
+     "status: added",
+     "expiry_frame: 2161",
+     "electro%: 0.4"
+    ],
+    "celestialgift-4pc-holder-pyro": [
+     "status: added",
+     "expiry_frame: 2161",
+     "pyro%: 0.4"
+    ],
+    "crit": true,
+    "damage": 252851.06690845365,
+    "def_mods": [
+     "pingmo-c4",
+     [
+      "status: added",
+      "expiry_frame: 1964",
+      "amount: -0.3"
+     ],
+     "durin-c6",
+     [
+      "status: added",
+      "expiry_frame: 2021",
+      "amount: -0.3"
+     ]
+    ],
+    "durin-c2-electro": [
+     "status: added",
+     "expiry_frame: 2021",
+     "electro%: 0.5"
+    ],
+    "durin-c2-hydro": [
+     "status: added",
+     "expiry_frame: 2021",
+     "hydro%: 0.5"
+    ],
+    "durin-c2-pyro": [
+     "status: added",
+     "expiry_frame: 2021",
+     "pyro%: 0.5"
+    ],
+    "ele": "hydro",
+    "grace-of-kenosis": [
+     "status: added",
+     "expiry_frame: 2169",
+     "atk: 708"
+    ],
+    "guidance-of-theosis": [
+     "status: added",
+     "expiry_frame: 2169",
+     "atk: 300"
+    ],
+    "nicole-c2": [
+     "status: added",
+     "expiry_frame: 2169",
+     "atk: 300"
+    ],
+    "osim-stack-wsa_bol6l1y2h-.4.1": [
+     "status: added",
+     "expiry_frame: 1922",
+     "dmg%: 0.3"
+    ],
+    "osim-stack-wsw_XAwhLN8TxC.0": [
+     "status: added",
+     "expiry_frame: 2702",
+     "atk%: 0.4"
+    ],
+    "osim-wsa_bol6l1y2h-.2.0@custom:wsc_o76EId5noh": [
+     "status: added",
+     "expiry_frame: -1",
+     "er: 0.2"
+    ],
+    "pingmo-c1": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.4"
+    ],
+    "pingmo-c6-crit-dmg-buff": [
+     "status: added",
+     "expiry_frame: -1",
+     "cd: 1"
+    ],
+    "pingmo-grand-accord": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.3"
+    ],
+    "pre_damage_mods": [
+     "pingmo-a4",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "hydro%: 0.4"
+     ],
+     "keqing-c4-accord",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.2"
+     ],
+     "pathfinders-light",
+     [
+      "status: rejected",
+      "reason: conditions not met"
+     ],
+     "osim-wsa_bol6l1y2h-.4.0@custom:wsc_o76EId5noh-atk",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.25"
+     ]
+    ],
+    "pyro-res": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.25"
+    ],
+    "resist_mods": [
+     "nicole-c2-hydro",
+     [
+      "status: added",
+      "expiry_frame: 1761",
+      "ele: hydro",
+      "amount: -0.25"
+     ]
+    ],
+    "source_frame": 1682,
+    "target": 1
+   },
+   "msg": "Type 3 Pingmo Vista (Arbored Zithersong)"
+  },
+  {
+   "char_index": 0,
+   "ended": 1702,
+   "event": "calc",
+   "frame": 1702,
+   "logs": {
+    "abil": "Type 3 Pingmo Vista (Arbored Zithersong)",
+    "amp_mult_total": 0,
+    "atk_per": 2.475,
+    "avg_crit_dmg": 195045.12518664042,
+    "avg_crit_dmg_react": 0,
+    "base_atk": 1113.81527,
+    "base_def": 868.4540138,
+    "base_dmg": 25588.72341396255,
+    "base_hp": 13247.4548864,
+    "bonus_dmg": 2.116,
+    "catalyzed": false,
+    "cd": 2.6933,
+    "char_lvl": 100,
+    "cr": 0.6865,
+    "damage": 252851.06690845365,
+    "damage_grp_mult": 1,
+    "def_adj": -0.6,
+    "def_mod": 0.7987220447284344,
+    "def_per": 0.073,
+    "dmg_if_crit": 252851.06690845365,
+    "dmg_if_crit_react": 0,
+    "ele": 13,
+    "ele_per": 1.366,
+    "elevation_bonus": 0,
+    "em": 0,
+    "em_bonus": 0,
+    "flat_atk": 1637,
+    "flat_def": 44,
+    "flat_dmg": 7565.4032769769265,
+    "flat_hp": 5079,
+    "hp_per": 0.105,
+    "ignore_def": 0.4,
+    "is_crit": true,
+    "melt_vape": false,
+    "pre_amp_dmg": 252851.06690845365,
+    "pre_crit_dmg": 68462.09809884214,
+    "pre_crit_dmg_react": 0,
+    "react_base_dmg_bonus": 0,
+    "react_bonus": 0,
+    "react_mult": 0,
+    "reaction_type": "",
+    "res": -0.15,
+    "res_mod": 1.075,
+    "src_frame": 1682,
+    "talent": 3.2725,
+    "target": 1,
+    "target_lvl": 110,
+    "total_scaling": 5507.50806325,
+    "use_def": false,
+    "use_em": false,
+    "use_hp": false
+   },
+   "msg": "Type 3 Pingmo Vista (Arbored Zithersong)"
+  },
+  {
+   "char_index": 1,
+   "ended": 1731,
+   "event": "pre_damage_mods",
+   "frame": 1731,
+   "logs": {
+    "addition": 3344.0528250601196,
+    "before": 0,
+    "effect_ends_at": 0,
+    "stacks_left": 18
+   },
+   "msg": "Durin C1 proc dmg add"
+  },
+  {
+   "char_index": 1,
+   "ended": 1731,
+   "event": "damage",
+   "frame": 1731,
+   "logs": {
+    "abil": "Starward Sword (Consecutive Slash)",
+    "amp": "",
+    "athameartis-team-buff": [
+     "status: added",
+     "expiry_frame: 1851",
+     "atk%: 0.56"
+    ],
+    "attack-tag": 6,
+    "beyond-the-chrysalis-crit-dmg": [
+     "status: added",
+     "expiry_frame: 2212",
+     "cd: 1.2"
+    ],
+    "cata": "",
+    "celestialgift-4pc-active-buff": [
+     "status: added",
+     "expiry_frame: 2161",
+     "electro%: 0.4"
+    ],
+    "celestialgift-4pc-holder-pyro": [
+     "status: added",
+     "expiry_frame: 2185",
+     "pyro%: 0.4"
+    ],
+    "crit": true,
+    "damage": 185547.10178346088,
+    "def_mods": [
+     "pingmo-c4",
+     [
+      "status: added",
+      "expiry_frame: 2062",
+      "amount: -0.3"
+     ],
+     "durin-c6",
+     [
+      "status: added",
+      "expiry_frame: 2080",
+      "amount: -0.3"
+     ]
+    ],
+    "durin-c2-electro": [
+     "status: added",
+     "expiry_frame: 2021",
+     "electro%: 0.5"
+    ],
+    "durin-c2-hydro": [
+     "status: added",
+     "expiry_frame: 2021",
+     "hydro%: 0.5"
+    ],
+    "durin-c2-pyro": [
+     "status: added",
+     "expiry_frame: 2021",
+     "pyro%: 0.5"
+    ],
+    "ele": "electro",
+    "grace-of-kenosis": [
+     "status: added",
+     "expiry_frame: 2169",
+     "atk: 708"
+    ],
+    "guidance-of-theosis": [
+     "status: added",
+     "expiry_frame: 2169",
+     "atk: 300"
+    ],
+    "keqing-a4": [
+     "status: added",
+     "expiry_frame: 2129",
+     "er: 0.15",
+     "em: 80",
+     "cr: 0.15"
+    ],
+    "keqing-c1-thunderbrand": [
+     "status: added",
+     "expiry_frame: 2237",
+     "electro%: 0.15"
+    ],
+    "keqing-c4": [
+     "status: added",
+     "expiry_frame: 2237",
+     "atk%: 0.25"
+    ],
+    "keqing-c6-attack": [
+     "status: added",
+     "expiry_frame: 1754",
+     "cd: 0.06",
+     "electro%: 0.06"
+    ],
+    "keqing-c6-burst": [
+     "status: added",
+     "expiry_frame: 2129",
+     "cd: 0.06",
+     "electro%: 0.06"
+    ],
+    "keqing-c6-charge": [
+     "status: added",
+     "expiry_frame: 1767",
+     "cd: 0.06",
+     "electro%: 0.06"
+    ],
+    "keqing-c6-skill": [
+     "status: added",
+     "expiry_frame: 2092",
+     "cd: 0.06",
+     "electro%: 0.06"
+    ],
+    "nicole-c2": [
+     "status: added",
+     "expiry_frame: 2169",
+     "atk: 300"
+    ],
+    "osim-stack-wsa_bol6l1y2h-.4.1": [
+     "status: added",
+     "expiry_frame: 1922",
+     "dmg%: 0.3"
+    ],
+    "osim-stack-wsw_XAwhLN8TxC.0": [
+     "status: added",
+     "expiry_frame: 2702",
+     "atk%: 0.4"
+    ],
+    "pingmo-c6-crit-dmg-buff": [
+     "status: added",
+     "expiry_frame: -1",
+     "cd: 1"
+    ],
+    "pingmo-grand-accord": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.3"
+    ],
+    "pre_damage_mods": [
+     "ts-4pc",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.35"
+     ],
+     "pingmo-a4",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "electro%: 0.4"
+     ],
+     "keqing-c4-accord",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.2"
+     ],
+     "pathfinders-light",
+     [
+      "status: added",
+      "expiry_frame: -1",
+      "dmg%: 0.58"
+     ],
+     "keqing-c4-thunderbrand",
+     [
+      "status: rejected",
+      "reason: conditions not met"
+     ]
+    ],
+    "pyro-res": [
+     "status: added",
+     "expiry_frame: -1",
+     "atk%: 0.25"
+    ],
+    "resist_mods": [
+     "nicole-c2-electro",
+     [
+      "status: added",
+      "expiry_frame: 1791",
+      "ele: electro",
+      "amount: -0.25"
+     ],
+     "durin-a1-electro",
+     [
+      "status: added",
+      "expiry_frame: 2021",
+      "ele: electro",
+      "amount: -0.35000000000000003"
+     ]
+    ],
+    "source_frame": 1649,
+    "target": 1
+   },
+   "msg": "Starward Sword (Consecutive Slash)"
+  },
+  {
+   "char_index": 1,
+   "ended": 1731,
+   "event": "calc",
+   "frame": 1731,
+   "logs": {
+    "abil": "Starward Sword (Consecutive Slash)",
+    "amp_mult_total": 0,
+    "atk_per": 2.612,
+    "avg_crit_dmg": 184467.81643260946,
+    "avg_crit_dmg_react": 0,
+    "base_atk": 1069.871289,
+    "base_def": 856.1063264,
+    "base_dmg": 6849.9044486759685,
+    "base_hp": 14034.4324648,
+    "bonus_dmg": 3.5860000000000003,
+    "catalyzed": false,
+    "cd": 4.916024,
+    "char_lvl": 100,
+    "cr": 0.9930000000000001,
+    "damage": 185547.10178346088,
+    "damage_grp_mult": 1,
+    "def_adj": -0.6,
+    "def_mod": 0.7987220447284344,
+    "def_per": 0.051,
+    "dmg_if_crit": 185547.10178346088,
+    "dmg_if_crit_react": 0,
+    "ele": 15,
+    "ele_per": 2.156,
+    "elevation_bonus": 0,
+    "em": 120,
+    "em_bonus": 0,
+    "flat_atk": 1635,
+    "flat_def": 44,
+    "flat_dmg": 3344.0528250601196,
+    "flat_hp": 4989,
+    "hp_per": 0,
+    "ignore_def": 0.4,
+    "is_crit": true,
+    "melt_vape": false,
+    "pre_amp_dmg": 185547.10178346088,
+    "pre_crit_dmg": 31363.48023325478,
+    "pre_crit_dmg_react": 0,
+    "react_base_dmg_bonus": 0,
+    "react_bonus": 0,
+    "react_mult": 0,
+    "reaction_type": "",
+    "res": -0.5,
+    "res_mod": 1.25,
+    "src_frame": 1649,
+    "talent": 0.6375,
+    "target": 1,
+    "target_lvl": 110,
+    "total_scaling": 5499.375095867999,
+    "use_def": false,
+    "use_em": false,
+    "use_hp": false
+   },
+   "msg": "Starward Sword (Consecutive Slash)"
+  }
+ ]
+}

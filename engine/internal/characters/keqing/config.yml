@@ -1,0 +1,231 @@
+use: pipeline
+kind: character
+name: keqing
+
+shortcuts:
+  - keq
+
+talents:
+  - attack:
+      - attack(1-Hit DMG)
+      - attack(2-Hit DMG)
+      - attack(3-Hit DMG)
+      - - attack(4-Hit DMG)
+        - attack(4-Hit DMG|1)
+      - attack(5-Hit DMG)
+  - charge:
+      - attack(Charged Attack DMG)
+      - attack(Charged Attack DMG|1)
+  - collision: attack(Plunge DMG)
+  - lowPlunge: attack(Low/High Plunge DMG)
+  - highPlunge: attack(Low/High Plunge DMG|1)
+
+  - skill: skill(Lightning Stiletto DMG)
+  - skillPress: skill(Slashing DMG)
+  - skillCA: skill(Thunderclap Slash DMG)
+
+  - burstInitial: burst(Skill DMG)
+  - burstDot: burst(Consecutive Slash DMG)
+  - burstFinal: burst(Last Attack DMG)
+
+docs:
+  issues:
+    - >-
+      osim: GI 7.4 beta kit (her Enlightenment rework, v7.3.50 beta data, docs/beta/keqing-7.3.50.md; beta data may
+      change), selected by '+params=[beta=1]' on Keqing's 'char' line or a character correction with betaKit: true
+      (engine/OSIM.md §5.5). Without it the live kit runs unchanged (bit-identical). Multiplier tables are the live
+      ones (unchanged in the beta data). The beta Seal of Accord stamina cost (20) is not modelled (CA stays 25).
+    - >-
+      Enlightenment (internal/template/enlightenment): Keqing is Radiant Yang (live and beta kit; only the beta kit
+      reads it). Accord needs a Profound Yin member (Yelan, Shenhe, Xianyun) or a member with both aspects (Zhongli,
+      Pingmo); Grand Accord comes from a Yang and a Yin skill/burst within 30 s (30 s, 18 s CD). Accord and the party
+      are fixed for the run (checked once at Init).
+    - >-
+      Thunderbrand: enemy status keqing-thunderbrand, 10 s, follows the enemy's hitlag; re-applying refreshes it.
+      "Stormscar" (Seal of Accord text) is taken to be the same mark. Applied (Accord) by the Lightning Stiletto hit
+      to every opponent it hits, by the burst's final strike (Accord) and, with C2, the first strike (no Accord
+      needed) to opponents without it.
+    - >-
+      Sublime Starslash: 280% ATK Electro, Elemental Skill DMG (AttackTagElementalArt), 1U without ICD (ICDTagNone),
+      single-target hit on the opponent, lands 10 frames after its trigger (estimate), snapshot when it lands. Burst
+      final strike (Accord) / first strike (C2) on a marked opponent: 1 Starslash per marked opponent hit; the burst
+      does not consume the mark (only Seal of Accord's text says it dispels), so with C2 both strikes can unleash
+      on the same mark. Seal of Accord (Accord): checked at the Charged Attack's first hit (21 frames); if an opponent
+      with Thunderbrand is within 8 m (estimate: her burst radius), the mark of her target (the primary target if
+      marked, else the closest marked opponent) is dispelled and 1 Starslash hits it. Once per Charged Attack.
+    - >-
+      Grand Accord: Normal/Charged Attacks 115%, Elemental Skill (incl. Starslash, Thunderclap Slash, C1 hits) and
+      Burst 125% of original DMG, applied like gcsim's other "X% of original DMG" effects (Wriothesley C2,
+      Neuvillette A1): the talent multiplier is scaled when the attack is created (action start; Starslash when
+      unleashed); flat DMG added later is not scaled; plunging attacks are not affected.
+    - >-
+      Beta A4 adds EM +80 to the 8 s CRIT Rate/ER buff. Beta C1: after Keqing applies Thunderbrand (also a refresh),
+      Electro DMG +15% for 10 s. Beta C2: particle chance 100% (5 s CD). Beta C4: after an off-field member's attack
+      (not transformative reaction DMG) damages an opponent with Thunderbrand, Normal/Charged Attack DMG +20% for 10 s;
+      Accord: every Enlightened party member's Elemental Skill/Burst DMG +20% for the whole run. Beta C6: each of the
+      4 entities also gives CRIT DMG +6% for 8 s.
+  fields:
+    .keqing.beta: 1 with the GI 7.4 beta kit (beta=1), else 0
+    .keqing.thunderbrand: Remaining frames of Thunderbrand on the primary target (0 without; beta kit)
+  frames:
+    - count: https://docs.google.com/spreadsheets/d/1GAeBzMr0XX89azZhpbjEqPfehgruwI3__GlfEgQ1VvA/edit?usp=sharing
+      count_credit: Kolibri#7675
+      video: https://youtu.be/kI6N3Mn5BQY
+      video_credit: Kolibri#7675
+    - count: https://docs.google.com/spreadsheets/d/1GAeBzMr0XX89azZhpbjEqPfehgruwI3__GlfEgQ1VvA/edit?usp=sharing
+      count_credit: Kolibri#7675
+      video: https://youtu.be/9xe2nygCtKE
+      video_credit: Kolibri#7675
+    - count: https://docs.google.com/spreadsheets/d/1GAeBzMr0XX89azZhpbjEqPfehgruwI3__GlfEgQ1VvA/edit?usp=sharing
+      count_credit: Kolibri#7675
+      video: https://youtu.be/bcmpBDTSBgI
+      video_credit: Kolibri#7675
+    - count: https://docs.google.com/spreadsheets/d/1zCwdd6_KYFqMD4OQ_llGLdDshoZTu_1pmAMysxGDQvs/edit?usp=sharing
+      count_credit: Kolibri#7675
+      video: https://youtu.be/KlgZlck5kQQ?t=842
+      video_credit: Kolibri#7675
+    - count: https://docs.google.com/spreadsheets/d/1ltsZEP0Z6bUlBzhuysmsDP8V_6wU5uwTR94OYXgJ0Tw/edit?usp=sharing
+      count_credit: Kolibri#7675
+      video: https://youtu.be/UhHgaq8dgB4
+      video_credit: Kolibri#7675
+    - count: https://docs.google.com/spreadsheets/d/16ZDmEBZOD4xeUcodxFJVuLC7IIqM9LGLilkct65mElg/edit?usp=sharing
+      count_credit: charliex3000
+      video: https://youtu.be/5py8uefL3eM
+      video_credit: charliex3000
+
+abilities:
+  - name: default
+    params:
+      beta: "osim: 1 = GI 7.4 beta kit (Enlightenment rework), 0 or missing = live kit. Set via '+params=[beta=1]' in Keqing's 'char' line (or a character correction with betaKit: true)."
+
+  - name: attack
+    hitbox:
+      - name: N1
+        shape: Box
+        center: Player
+        box: [1.5, 2.2]
+        hitlag: {time: 0.03, scale: 0.01, defense_halt: true}
+
+      - name: N2
+        shape: Circle
+        center: Player
+        offset: [0, 0.5]
+        radius: 1.5
+        hitlag: {time: 0.03, scale: 0.01, defense_halt: true}
+
+      - name: N3
+        shape: Circle
+        center: Player
+        offset: [0, 1]
+        radius: 1.8
+        hitlag: {time: 0.06, scale: 0.01, defense_halt: true}
+
+      - name: N4-1
+        shape: Circle
+        center: Player
+        offset: [0, 0.6]
+        radius: 1.5
+
+      - name: N4-2
+        shape: Circle
+        center: Player
+        offset: [0, 0.6]
+        radius: 1.5
+        hitlag: {time: 0.03, scale: 0.01, defense_halt: true}
+
+      - name: N5-Target
+        shape: Circle
+        center: PrimaryTarget
+        radius: 0.8
+
+  - name: charge
+    note: Need to use attack right before charge.
+    hitbox:
+      - name: CA-1
+        shape: Circle
+        center: Player
+        offset: [0, 1.5]
+        radius: 2.2
+
+      - name: CA-2
+        shape: Circle
+        center: Player
+        offset: [0, 1.8]
+        radius: 2.3
+
+  - name: plunge
+    hitbox:
+      - name: Plunge
+        shape: Circle
+        center: Player
+        offset: [0, 1]
+        radius: 1
+
+      - name: Low_Plunge
+        shape: Circle
+        center: Player
+        offset: [0, 1]
+        radius: 3
+
+      - name: High_Plunge
+        shape: Circle
+        center: Player
+        offset: [0, 1]
+        radius: 5
+
+  - name: low_plunge
+    note: Previous action must be a jump buffed via Xianyun's burst for example.
+    params:
+      collision: 0 for no collision dmg (default), 1 for collision dmg.
+
+  - name: high_plunge
+    note: Previous action must be a jump buffed via Xianyun's burst for example.
+    params:
+      collision: 0 for no collision dmg (default), 1 for collision dmg.
+
+  - name: skill
+    hitbox:
+      - name: E-LightningStiletto
+        shape: Circle
+        center: PrimaryTarget
+        radius: 1.6
+
+      - name: E-Slashing
+        shape: Circle
+        center: Player
+        offset: [0, 1]
+        radius: 3
+        hitlag: {time: 0.09, scale: 0.01}
+
+      - name: E-ThunderclapSlash-1
+        shape: Circle
+        center: Player
+        radius: 2.5
+
+      - name: E-ThunderclapSlash-2
+        shape: Circle
+        center: Player
+        radius: 2.5
+
+  - name: burst
+    hitbox:
+      - name: Q
+        shape: Circle
+        center: Player
+        radius: 8
+
+  - name: cons
+    hitbox:
+      - name: E-C1-Start
+        shape: Circle
+        center: Player
+        radius: 2
+
+      - name: E-C1-Terminus
+        shape: Circle
+        center: PrimaryTarget
+        offset: [0, 1.5]
+        radius: 2
+
+  - name: walk
+    note: No action followed by walk (except low_plunge and high_plunge) has proper frames.

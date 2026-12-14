@@ -1,0 +1,177 @@
+/*
+ * optimized-sim design tokens — design language "H / Jade".
+ * Source of truth for colors, type and radii. Values come from docs/design/source/EN-*.dc.html.
+ *
+ * Tailwind only scans the folders listed below (no git repo here, so automatic detection
+ * would crawl the vendored GO / gcsim sources). Add a @source line if a new code folder
+ * uses Tailwind classes.
+ */
+@import "tailwindcss" source(none);
+@source "./";
+@source "../index.html";
+@source "../../../packages";
+
+/* static: emit every token as a CSS variable even if no class uses it, so inline styles can use var(--color-…). */
+@theme static {
+  /* ---- surfaces ---- */
+  --color-bg: #111317; /* page background; input background */
+  --color-rail: #0c0e11; /* icon rail; code / log blocks */
+  --color-panel: #14161b; /* side panels (Workshop list, Artifact filters) */
+  --color-card: #181b21; /* cards, sections */
+  --color-subtle: #1b1f26; /* selected row inside a side panel */
+  --color-raised: #20242c; /* tiles inside cards, active segment, tags */
+
+  /* ---- lines ---- */
+  --color-line: #2c313b; /* default border / divider */
+  --color-line-soft: #22262e; /* rail + side panel edge */
+  --color-line-strong: #3a404b; /* dashed "add" buttons, switch off track, popover border, empty pips */
+
+  /* ---- text ---- */
+  --color-text: #eceef2;
+  --color-text-2: #c4c9d2;
+  --color-muted: #9aa1ae;
+  --color-faint: #7a8291; /* unchecked checkbox border, neutral status dot */
+  --color-dim: #5c6370; /* disabled icon */
+
+  /* ---- accent ---- */
+  --color-jade: #3ccf9e;
+  --color-jade-tint: #17342b; /* selected background, "soft" buttons */
+  --color-jade-soft: #a9d9c7; /* text on jade-tint */
+  --color-jade-line: #2e5e4d; /* border on jade-tint */
+  --color-jade-deep: #2a7a60; /* secondary jade (charts) */
+  --color-on-jade: #0b1a14; /* text on solid jade */
+
+  /* ---- status ---- */
+  --color-warn: #f2b84b;
+  --color-warn-tint: #3a2e14;
+  --color-danger: #f2706a;
+  --color-danger-tint: #3a1a1a;
+
+  /* ---- rarity ---- */
+  --color-r5: #e8b04b;
+  --color-r4: #a982e0;
+  --color-r3: #5fa8d3;
+  --color-r2: #6fb28a;
+  --color-r1: #9aa1ae;
+
+  /* ---- elements (+ the dark tint used behind portraits) ---- */
+  --color-pyro: #ff6b4a;
+  --color-pyro-tint: #3a1f1a;
+  --color-hydro: #4c9bff;
+  --color-hydro-tint: #172a42;
+  --color-electro: #a77bf3;
+  --color-electro-tint: #261e3a;
+  --color-cryo: #8fd6f0;
+  --color-cryo-tint: #16303a;
+  --color-anemo: #5ed8b4;
+  --color-anemo-tint: #15332b;
+  --color-geo: #f2c04d;
+  --color-geo-tint: #3a3016;
+  --color-dendro: #9bd14b;
+  --color-dendro-tint: #22331a;
+  --color-physical: #c4c9d2;
+  --color-physical-tint: #262a31;
+
+  /* ---- code (gcsl editor, config previews, event log) ---- */
+  --color-code: #d5d9e0;
+  --color-code-keyword: #7fb2ff;
+  --color-code-string: #9bd8b8;
+  --color-code-comment: #7d8593;
+  --color-code-note: #8e96a3;
+
+  /* ---- type ---- */
+  --font-sans: "Manrope Variable", "Manrope", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace;
+
+  /* Pixel font sizes used by the designs: text-11 … text-28, text-nav (10.5, rail labels), text-display (46).
+     Font-size names must not reuse a color name (text-rail would also set the rail color). */
+  --text-nav: 10.5px;
+  --text-11: 11px;
+  --text-12: 12px;
+  --text-13: 13px;
+  --text-14: 14px;
+  --text-15: 15px;
+  --text-16: 16px;
+  --text-17: 17px;
+  --text-18: 18px;
+  --text-20: 20px;
+  --text-22: 22px;
+  --text-28: 28px;
+  --text-display: 46px;
+  --text-display--line-height: 1.05;
+
+  /* ---- radii ---- */
+  --radius-dialog: 16px;
+  --radius-card: 14px;
+  --radius-tile: 12px;
+  --radius-tile-sm: 10px;
+  --radius-chip: 8px;
+  --radius-chip-sm: 7px;
+  --radius-pill: 20px;
+
+  /* ---- shadows ---- */
+  --shadow-pop: 0 12px 28px rgba(0, 0, 0, 0.45);
+  --shadow-dialog: 0 24px 60px rgba(0, 0, 0, 0.55);
+
+  /* ---- layout ---- */
+  --spacing-rail: 84px;
+  --spacing-side: 270px;
+  --container-page: 1680px;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background: var(--color-bg);
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    /* The designs use the browser's "normal" line height for Manrope (~1.37). */
+    line-height: normal;
+    font-variant-numeric: tabular-nums;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  summary {
+    cursor: pointer;
+  }
+  ::placeholder {
+    color: var(--color-muted);
+    opacity: 1;
+  }
+  /* One focus style everywhere: a jade outline on keyboard focus. */
+  :focus-visible {
+    outline: 2px solid var(--color-jade);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--color-jade) 35%, transparent);
+  }
+  * {
+    scrollbar-color: var(--color-line-strong) transparent;
+  }
+}
+
+@keyframes osim-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes osim-pop {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.985);
+  }
+}
+@keyframes osim-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

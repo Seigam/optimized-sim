@@ -7,9 +7,21 @@ coverage/
 .vite/
 *.tsbuildinfo
 
-# Engine build output (produced by tools/wasm-build)
-apps/web/public/engine/
-*.wasm
+# The engine build (apps/web/public/engine/: main.wasm, wasm_exec.js, version.json, talents.json) is
+# committed on purpose: hosts such as Vercel build the site with plain `npm run build` and no Go toolchain.
+# Rebuild it with `npm run build:wasm` and commit it together with every engine/ change.
+
+# Upstream gcsim, used read-only as a reference and by the engine parity check (tools/wasm-build/parity);
+# not needed to build or test the app. See README "Upstream sources".
+gcsim-main/
+
+# Personal data: never committed (the repository is public)
+# - the maintainer's Genshin Optimizer account export used by tests and `?fixture=user`
+fixtures/user-go-database.json
+# - exported packs of Workshop items / teams (Settings › Export a pack)
+*.osim-pack.json
+# - full backups (Settings › Export everything)
+*.osim.json
 
 # Temporary design export folder
 out/
